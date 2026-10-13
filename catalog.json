@@ -1,0 +1,1518 @@
+{
+  "title": "Awesome Readwise",
+  "introduction": "A curated list of awesome [Readwise](https://readwise.io/) and [Reader](https://readwise.io/read) libraries, plugins, software, and resources. For official software, visit [Readwise.io's GitHub Page](https://github.com/readwiseio).",
+  "sections": [
+    {
+      "title": "Official apps",
+      "entries": [
+        {
+          "name": "Reader web app",
+          "url": "https://read.readwise.io/",
+          "description": "",
+          "products": [
+            "Reader"
+          ]
+        },
+        {
+          "name": "Readwise web app",
+          "url": "https://readwise.io/",
+          "description": "",
+          "products": [
+            "Readwise"
+          ]
+        },
+        {
+          "name": "Reader for Android",
+          "url": "https://play.google.com/store/apps/details?id=com.readermobile",
+          "description": "Google Play link.",
+          "products": [
+            "Reader"
+          ]
+        },
+        {
+          "name": "Readwise for Android",
+          "url": "https://play.google.com/store/apps/details?id=com.readwise",
+          "description": "Google Play link.",
+          "products": [
+            "Readwise"
+          ]
+        },
+        {
+          "name": "Reader for iOS and iPad",
+          "url": "https://apps.apple.com/us/app/readwise-reader/id1567599761",
+          "description": "App Store link.",
+          "products": [
+            "Reader"
+          ]
+        },
+        {
+          "name": "Readwise for iOS and iPad",
+          "url": "https://apps.apple.com/us/app/readwise/id1476885528",
+          "description": "App Store link (also for Apple Silicon Macs).",
+          "products": [
+            "Readwise"
+          ]
+        },
+        {
+          "name": "Reader for macOS and Windows",
+          "url": "https://readwise.io/read/download",
+          "description": "Download page for the “alpha” version of Reader for Desktop. Also installable for macOS via Homebrew: `brew install reader`.",
+          "products": [
+            "Reader"
+          ]
+        }
+      ],
+      "description": "Start here to install Readwise or Reader on your computer, phone, or tablet."
+    },
+    {
+      "title": "Imports",
+      "description": "Bring highlights, notes, and documents into Readwise or Reader.",
+      "sections": [
+        {
+          "title": "Book summaries",
+          "entries": [
+            {
+              "name": "Blinkist-to-Readwise",
+              "url": "https://github.com/tibobrc/Blinkist-to-Readwise",
+              "description": "Export highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "shortform-to-readwise",
+              "url": "https://github.com/nicolevanderhoeven/shortform-to-readwise",
+              "description": "Import highlights from Shortform.com.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Browser capture & actions",
+          "entries": [
+            {
+              "name": "comments-to-readwise",
+              "url": "https://github.com/marcus-crane/comments-to-readwise",
+              "description": "A basic extension for sending comments to Readwise as \"tweets\".",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "plus-readwise",
+              "url": "https://github.com/jchen1/plus-readwise",
+              "description": "Save snippets from the browser to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "PopClip",
+              "url": "https://www.popclip.app/extensions/#q=readwise",
+              "description": "Instant text actions to save highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Calibre",
+          "entries": [
+            {
+              "name": "calibre-plugin-readwise",
+              "url": "https://github.com/iamwillbar/calibre-plugin-readwise",
+              "description": "An export plugin for Calibre.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Diigo",
+          "entries": [
+            {
+              "name": "diiggo-to-readwise",
+              "url": "https://github.com/dexter-stpierre/diiggo-to-readwise",
+              "description": "Sync Diigo highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discord",
+          "entries": [
+            {
+              "name": "Readwise Discord bot",
+              "url": "https://docs.readwise.io/readwise/docs/faqs/discord-bot",
+              "description": "The official Discord bot lets members save messages, links, and images to their Readwise Library.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Drafts",
+          "entries": [
+            {
+              "name": "Drafts - Readwise",
+              "url": "https://actions.getdrafts.com/a/1fl",
+              "description": "add highlights from Draft to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "Drafts - Readwise Reader",
+              "url": "https://actions.getdrafts.com/a/2E9",
+              "description": "add highlights from Draft to Reader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Google Docs",
+          "entries": [
+            {
+              "name": "reader-google-docs",
+              "url": "https://github.com/marcus-crane/reader-google-docs",
+              "description": "Import Google Docs into Reader (archived).",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "JustRead",
+          "entries": [
+            {
+              "name": "JustRead",
+              "url": "https://justread.app/",
+              "description": "EPUB, PDF and comic reader for iPhone and iPad that syncs highlights and notes to Readwise automatically.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kindle",
+          "entries": [
+            {
+              "name": "kindle2readwise",
+              "url": "https://github.com/biokraft/kindle2readwise",
+              "description": "A Python app for exporting Kindle highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Kobo",
+          "entries": [
+            {
+              "name": "kobo-to-readwise",
+              "url": "https://github.com/zakkolar/kobo-to-readwise",
+              "description": "Extract highlights from Kobo devices and convert them into a CSV file for Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "kobo_readwise",
+              "url": "https://github.com/taiansu/kobo_readwise",
+              "description": "Send Kobo eReader bookmarks to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "kobwise",
+              "url": "https://github.com/osteel/kobwise",
+              "description": "Convert Kobo annotations into Readwise highlights.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "october",
+              "url": "https://github.com/marcus-crane/october",
+              "description": "A simple GUI for retrieving Kobo highlights and syncing them with Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "LiquidText",
+          "entries": [
+            {
+              "name": "LT→R",
+              "url": "https://gregwolanski.com/lt2r?ref=awesome-readwise",
+              "description": "Add grouped highlights to your imports from LiquidText into Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Local highlights",
+          "entries": [
+            {
+              "name": "Readwise.md",
+              "url": "https://github.com/bobbyhiddn/Readwise.md",
+              "description": "A script that pushes all quotes from a folder to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-note-extractor",
+              "url": "https://github.com/elchead/readwise-note-extractor",
+              "description": "Export markdown highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Logseq",
+          "entries": [
+            {
+              "name": "logseq-readwise-reader-export",
+              "url": "https://github.com/pstuifzand/logseq-readwise-reader-export",
+              "description": "Export blocks to Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mastodon",
+          "entries": [
+            {
+              "name": "mastobot",
+              "url": "https://github.com/nicolevanderhoeven/mastobot",
+              "description": "A Mastodon bot for sending toots to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Moon+ Reader",
+          "entries": [
+            {
+              "name": "mrexpt2html",
+              "url": "https://github.com/lockcp/mrexpt2html",
+              "description": "Import Moon+ Reader highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "News & RSS feeds",
+          "entries": [
+            {
+              "name": "miniflux-to-reader",
+              "url": "https://github.com/th1nkful/miniflux-to-reader",
+              "description": "Export Miniflux articles to Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "Readform",
+              "url": "https://github.com/fr0der1c/Readform",
+              "description": "Send full articles from paywalled news websites to Reader feed.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Obsidian",
+          "entries": [
+            {
+              "name": "obsidian-readwise-reader",
+              "url": "https://github.com/joerncodes/obsidian-readwise-reader",
+              "description": "An Obsidian plugin to publish notes to Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Podcasts",
+          "entries": [
+            {
+              "name": "PodHighlighter",
+              "url": "https://www.podhighlighter.io/",
+              "description": "Sync podcast highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "snipd",
+              "url": "https://www.snipd.com/",
+              "description": "Highlight, take notes, and summarize your favorite podcasts using AI.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "PodNote",
+              "url": "https://www.icloud.com/shortcuts/1c13a7d9b33b4b6d85231b1c7d572b35",
+              "description": "A shortcut to highlight sections of podcasts.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Raindrop",
+          "entries": [
+            {
+              "name": "raindrop-highlights-readwise",
+              "url": "https://github.com/luhmann/raindrop-highlights-readwise",
+              "description": "Import highlights from Raindrop to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "reMarkable",
+          "entries": [
+            {
+              "name": "rextract",
+              "url": "https://github.com/zachwick/rextract",
+              "description": "A toolchain for moving Remarkable highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Scribd",
+          "entries": [
+            {
+              "name": "scribd-readwise-integration",
+              "url": "https://github.com/micahlt/scribd-readwise-integration",
+              "description": "Send highlights from Scibd to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shortcuts for iPhone & iPad",
+          "note": "Note: All of the shortcuts listed above were created by Chris.sk and were last updated on **2023-09-16**.\nThese shortcuts may become outdated over time, so please refer to the Discord conversation for the most recent updates. [here](https://discord.com/channels/886992134505398314/1092171483792556182).",
+          "entries": [
+            {
+              "name": "Batch Save to Readwise Reader",
+              "url": "https://www.icloud.com/shortcuts/ba4101ca05ce4a5ebccb857999287a78",
+              "description": "Batch saves links to Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "Save to Readwise Reader",
+              "url": "https://www.icloud.com/shortcuts/1b0d4bc72603483cbac0a559844713d1",
+              "description": "Takes text input to search within Readwise.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Telegram",
+          "entries": [
+            {
+              "name": "readwise_telegram_bot",
+              "url": "https://github.com/ixnet/readwise_telegram_bot",
+              "description": "A bot for Telegram integration.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Twitter",
+          "entries": [
+            {
+              "name": "SaveToReadwiseReaderOnTwitter",
+              "url": "https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter",
+              "description": "save tweets to Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Wallabag",
+          "entries": [
+            {
+              "name": "wallabag2readwise",
+              "url": "https://github.com/rwxd/wallabag2readwise",
+              "description": "Export / synchronize Wallabag annotations to Readwise highlights.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Weread",
+          "entries": [
+            {
+              "name": "weread-to-readwise",
+              "url": "https://github.com/wogong/weread-to-readwise",
+              "description": "Convert Weread notes into a CSV file compatible with Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "wereadwise",
+              "url": "https://github.com/fuergaosi233/wereadwise",
+              "description": "Export Weread highlights to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Zotero",
+          "entries": [
+            {
+              "name": "Zotero2Readwise",
+              "url": "https://github.com/e-alizadeh/Zotero2Readwise",
+              "description": "A Python library to retrieve annotations and notes from Zotero and upload them to Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "Zotero2Readwise-Sync",
+              "url": "https://github.com/e-alizadeh/Zotero2Readwise-Sync",
+              "description": "Automated and scheduled trigger for the Zotero2Readwise Python library.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Exports",
+      "description": "Send Readwise highlights or Reader documents to other apps and files.",
+      "sections": [
+        {
+          "title": "Amplenote",
+          "entries": [
+            {
+              "name": "readwise",
+              "url": "https://github.com/alloy-org/readwise",
+              "description": "Amplenote Readwise integration.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Anki",
+          "entries": [
+            {
+              "name": "readwise-anki",
+              "url": "https://github.com/mattbarlow-sg/readwise-anki",
+              "description": "An unofficial Readwise add-on for Anki.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise2anki",
+              "url": "https://github.com/ethan-butler-alight/readwise2anki",
+              "description": "An Anki plugin to export Readwise highlights to Anki decks.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise2anki",
+              "url": "https://github.com/volker-fr/readwise2anki",
+              "description": "A CLI tool to sync Readwise highlights to Anki using AnkiConnect.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "smoothbrain-anki",
+              "url": "https://github.com/smoothbrain-ai/smoothbrain-anki",
+              "description": "An Anki plugin to create flashcards from Readwise highlights using the OpenAI GPT.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bear",
+          "entries": [
+            {
+              "name": "Bear Note App Integration",
+              "url": "https://benbailey.me/2023/06/03/how-i-sync.html",
+              "description": "User-built RW 1.0 integration with the Bear Note App.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Craft",
+          "entries": [
+            {
+              "name": "readwise-craft-extension",
+              "url": "https://github.com/mattflux/readwise-craft-extension?tab=readme-ov-file",
+              "description": "An extension to import highlight to craft.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Datasette",
+          "entries": [
+            {
+              "name": "readwise-to-datasette",
+              "url": "https://github.com/iloveitaly/readwise-to-datasette",
+              "description": "Extract Readwise highlights into a Datasette SQLite database.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Discord",
+          "entries": [
+            {
+              "name": "readwise_to_discord",
+              "url": "https://github.com/clement0910/readwise_to_discord",
+              "description": "Share notes and articles by sending Readwise data to Discord.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "EPUB & Word",
+          "entries": [
+            {
+              "name": "readwise-epub",
+              "url": "https://github.com/GeorgeHahn/readwise-epub",
+              "description": "Create EPUBs from your Readwise Reader inbox.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "Kindle-highlight-to-Word-document-script",
+              "url": "https://github.com/AEchRod/Kindle-highlight-to-Word-document-script",
+              "description": "Create a Word document from your highlights.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Local Markdown files",
+          "entries": [
+            {
+              "name": "ReadwiseSync",
+              "url": "https://github.com/heshanpadmasiri/ReadwiseSync",
+              "description": "Sync Readwise highlights to local files.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise2directory",
+              "url": "https://github.com/nicrivard/readwise2directory",
+              "description": "Update and store highlights locally (in markdown).",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Logseq",
+          "entries": [
+            {
+              "name": "logseq-readwise-plugin",
+              "url": "https://github.com/hkgnp/logseq-readwise-plugin",
+              "description": "Pull Readwise highlights into Logseq.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Mem",
+          "entries": [
+            {
+              "name": "mem-readwise-sync",
+              "url": "https://github.com/riclib/mem-readwise-sync",
+              "description": "Sync books, articles, and highlights to Mem.ai.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Obsidian",
+          "entries": [
+            {
+              "name": "obsidian-readwise-inbox",
+              "url": "https://github.com/TfTHacker/obsidian-readwise-inbox",
+              "description": "An inbox for processing Readwise highlights in Obsidian.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "obsidian-readwise",
+              "url": "https://github.com/renehernandez/obsidian-readwise",
+              "description": "Sync Readwise highlights into your Obsidian vault.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Pinboard",
+          "entries": [
+            {
+              "name": "reader2pinboard",
+              "url": "https://github.com/moefuerst/reader2pinboard",
+              "description": "Import articles saved in Readwise Reader to Pinboard.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "reader_to_pinboard",
+              "url": "https://github.com/basepi/reader_to_pinboard",
+              "description": "A script for sending archived Readwise Reader items to Pinboard.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "RemNote",
+          "entries": [
+            {
+              "name": "remnote-readwise",
+              "url": "https://github.com/bjsi/remnote-readwise",
+              "description": "Sync Readwise highlights into RemNote.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Roam",
+          "entries": [
+            {
+              "name": "Readwise2Roam",
+              "url": "https://github.com/jammastergirish/Readwise2Roam",
+              "description": "Migrate Readwise highlights to Roam Research.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-template",
+              "url": "https://github.com/natterstefan/readwise-template",
+              "description": "A Readwise export template for Roam (or other tools for thought).",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Supernote",
+          "entries": [
+            {
+              "name": "Readwise Supernote Digest",
+              "url": "https://github.com/philips/readwise-supernote-digest#readwise-supernote-digest",
+              "description": "A Supernote plugin to integrate Readwise into the epaper tablet's note taking application.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tana",
+          "entries": [
+            {
+              "name": "tana-readwise-exporter",
+              "url": "https://github.com/ashrithr/tana-readwise-exporter",
+              "description": "A CLI to export highlights to Tana.io.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ulysses",
+          "entries": [
+            {
+              "name": "readwise-ulusses",
+              "url": "https://github.com/terror/readwise-ulysses",
+              "description": "Sync highlights from Readwise to Ulysses.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Workflowy",
+          "entries": [
+            {
+              "name": "readwise-workflowy-integration",
+              "url": "https://github.com/zackdn/readwise-workflowy-integration",
+              "description": "Import Readwise notes directly into Workflowy.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Backups",
+      "description": "Keep a separate archival copy of your Readwise data.",
+      "sections": [
+        {
+          "title": "AWS S3",
+          "entries": [
+            {
+              "name": "readwise-s3",
+              "url": "https://github.com/fedragon/readwise-s3",
+              "description": "Backup Readwise.io content to AWS S3.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Reading & highlights",
+      "description": "Read, manage your library, and revisit highlights.",
+      "sections": [
+        {
+          "title": "KOReader",
+          "entries": [
+            {
+              "name": "readwisereader",
+              "url": "https://github.com/tomtom800/readwisereader",
+              "description": "A plugin to sync documents to KOReader.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reader apps & customization",
+          "entries": [
+            {
+              "name": "enhanced-readwise-reader",
+              "url": "https://github.com/sodastereo/enhanced-readwise-reader",
+              "description": "An enhanced version of the Readwise Reader UI for the Arc browser Boost.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-list",
+              "url": "https://github.com/rockiedo/readwise-lite",
+              "description": "A minimal version of the Readwise app.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-reader-desktop",
+              "url": "https://github.com/ondrejfuhrer/readwise-reader-desktop",
+              "description": "A simple Electron app for the Readwise Reader web application.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reader library management",
+          "entries": [
+            {
+              "name": "readwise-reader-management",
+              "url": "https://github.com/LZong-tw/readwise-reader-management",
+              "description": "A CLI-based tool to manage documents in Readwise, currently focus on bulk duplicate deletions.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-reader-filter",
+              "url": "https://github.com/volker-fr/readwise-reader-filter",
+              "description": "A CLI tool to filter and manage Readwise Reader feed entries by configurable rules.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Reading habits",
+          "entries": [
+            {
+              "name": "Beeminder",
+              "url": "https://www.beeminder.com/readwisereader",
+              "description": "Beeminder, a self-tracker with commitment contracts.",
+              "entries": [
+                {
+                  "name": "Beeminder Blog",
+                  "url": "https://blog.beeminder.com/readwise/",
+                  "description": "A blog post discussing the integration.",
+                  "products": [
+                    "Reader"
+                  ]
+                }
+              ],
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Revisit highlights",
+          "entries": [
+            {
+              "name": "readwise-feed",
+              "url": "https://github.com/jckw/readwise-feed",
+              "description": "A passive social media feed of user's reading activity.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-random-quote",
+              "url": "https://github.com/TedisAgolli/readwise-random-quote",
+              "description": "A Next.js app that generators quotes from Readwise highlights.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Automation & sharing",
+      "description": "Use launchers, shortcuts, and browser tools to work with your library.",
+      "sections": [
+        {
+          "title": "Alfred",
+          "entries": [
+            {
+              "name": "alfred-readwise",
+              "url": "https://github.com/giovannicoppola/alfred-readwise",
+              "description": "An Alfred Workflow for your Readwise account.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Browser capture & actions",
+          "entries": [
+            {
+              "name": "FeedWise",
+              "url": "https://chromewebstore.google.com/detail/feedwise/mddkmjedifnddecckcjlfcoahjfgdcmb",
+              "description": "Transform your social media feeds into daily wisdom with Readwise highlights and Obsidian notes.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "LaunchBar",
+          "entries": [
+            {
+              "name": "Reade",
+              "url": "https://github.com/quinncomendant/Reade.lbaction",
+              "description": "LaunchBar action to interact with the Readwise and Reader APIs.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Raycast",
+          "entries": [
+            {
+              "name": "readwise-reader",
+              "url": "https://github.com/raycast/extensions/tree/main/extensions/readwise-reader",
+              "description": "extension to interact with Reader.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise",
+              "url": "https://github.com/raycast/extensions/tree/main/extensions/readwise",
+              "description": "extension to interact with Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Shortcuts for iPhone & iPad",
+          "note": "Note: All of the shortcuts listed above were created by Chris.sk and were last updated on **2023-09-16**.\nThese shortcuts may become outdated over time, so please refer to the Discord conversation for the most recent updates. [here](https://discord.com/channels/886992134505398314/1092171483792556182).",
+          "entries": [
+            {
+              "name": "Readwise Reader Search",
+              "url": "https://www.icloud.com/shortcuts/3f7d49fb62704499ba3b97128c06c383",
+              "description": "Takes text input to search within Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "Readwise Search",
+              "url": "https://www.icloud.com/shortcuts/9536fd1b96c44150ac0255e8a7bdecbc",
+              "description": "",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "Show Latest Readwise Highlights",
+              "url": "https://www.icloud.com/shortcuts/976c4d2059ea4e869a9e25a648cba2f4",
+              "description": "Displays your latest Readwise highlights.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "Show Readwise Highlights for Tag",
+              "url": "https://www.icloud.com/shortcuts/d6e98b5046eb450eb0aceb5234a8b721",
+              "description": "Display Readwise highlights for a specific tag.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "AI & assistants",
+      "description": "Chat with highlights, use AI assistants, and connect agents through skills and MCP servers.",
+      "sections": [
+        {
+          "title": "Agent skills",
+          "entries": [
+            {
+              "name": "readwise-skills",
+              "url": "https://github.com/readwiseio/readwise-skills",
+              "description": "The official agent skills from RW.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-skill",
+              "url": "https://github.com/ryanlyn/readwise-skill",
+              "description": "A collection of agent skills and CLI for RW + Reader.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Chat & search",
+          "entries": [
+            {
+              "name": "quoordinates",
+              "url": "https://github.com/bramses/quoordinates",
+              "description": "A tool to visualize Kindle Highlights from Readwise using OpenAI Embeddings.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-chat",
+              "url": "https://github.com/acmeyer/readwise-chat",
+              "description": "A chatbot that pulls highlights from your Readwise account, using the ChatGPT API.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-highlights-chat",
+              "url": "https://github.com/intellectronica/readwise-highlights-chat/tree/main",
+              "description": "Chat over highlights with OpenAI, LangChain, and Chroma.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readspace",
+              "url": "https://github.com/maxprogram/readspace",
+              "description": "A semantic search tool for your Readwise highlights.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Command-line assistants",
+          "entries": [
+            {
+              "name": "readwise",
+              "url": "https://github.com/thoreinstein/readwise",
+              "description": "A Gemini CLI extension for interfacing with your RW Reader highlights.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ghostreader prompts",
+          "entries": [
+            {
+              "name": "(Unofficial) - Ghostreader Prompts",
+              "url": "https://github.com/Scarvy/ghostreader-prompts",
+              "description": "A collection of user-created prompts for Readwise Reader's \"Copilot of Reading\" feature Ghostreader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Highlight tagging",
+          "entries": [
+            {
+              "name": "readwise-gpt-tagger",
+              "url": "https://github.com/duartemartins/readwise-gpt-tagger",
+              "description": "Export all highlights to CSV, tag them using GPT, and update them on Readwise.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "MCP servers",
+          "entries": [
+            {
+              "name": "readwise-mcp",
+              "url": "https://github.com/readwiseio/readwise-mcp",
+              "description": "The official RW MCP (Deprecated)",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-mcp-enhanced",
+              "url": "https://github.com/arnaldo-delisio/readwise-mcp-enhanced",
+              "description": "A MCP server unifying RW Reader + RW with text processing and context optimization.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-mcp",
+              "url": "https://www.npmjs.com/package/@readwise/readwise-mcp",
+              "description": "the official Readwise MCP server.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-mcp-http-server",
+              "url": "https://github.com/CaseyRo/readwise-mcp-http-server",
+              "description": "A Node.js HTTP server that provides proper MCP over HTTP.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "remote-readwise-mcp",
+              "url": "https://github.com/mayankbohra/remote-readwise-mcp",
+              "description": "a Python MCP server.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Developer tools",
+      "description": "Build your own integrations with API documentation, client libraries, and command-line tools.",
+      "sections": [
+        {
+          "title": "API documentation",
+          "entries": [
+            {
+              "name": "Readwise",
+              "url": "https://readwise.io/api_deets",
+              "description": "",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "Readwise Reader",
+              "url": "https://readwise.io/reader_api",
+              "description": "",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "API collections",
+          "entries": [
+            {
+              "name": "readwise-postman",
+              "url": "https://github.com/herczogzoltan/readwise-postman",
+              "description": "A Postman collection for Readwise API endpoints.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-bruno",
+              "url": "https://github.com/Scarvy/readwise-bruno",
+              "description": "A Bruno collection for Readwise and Reader API endpoints.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Command-line tools",
+          "entries": [
+            {
+              "name": "readwise-cli",
+              "url": "https://github.com/readwiseio/readwise-cli",
+              "description": "The official RW CLI.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-reader-cli",
+              "url": "https://github.com/Scarvy/readwise-reader-cli",
+              "description": "A Python-based CLI for Readwise Reader.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-reader-cli",
+              "url": "https://github.com/lis186/readwise-reader-cli",
+              "description": "A TS-based CLI for RW Reader API.",
+              "products": [
+                "Reader"
+              ]
+            },
+            {
+              "name": "readwise-rs",
+              "url": "https://github.com/prasincs/readwise-rs",
+              "description": "A Rust-based CLI for RW.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Python libraries",
+          "entries": [
+            {
+              "name": "pyreadwise",
+              "url": "https://github.com/rwxd/pyreadwise",
+              "description": "A Python module for using the Readwise API.",
+              "products": [
+                "Readwise"
+              ]
+            },
+            {
+              "name": "readwise-api",
+              "url": "https://github.com/floscha/readwise-api",
+              "description": "An unofficial Python client for the Readwise Reader API.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Go libraries",
+          "entries": [
+            {
+              "name": "readwise-go",
+              "url": "https://github.com/ethanholz/readwise-go",
+              "description": "A wrapper around Readwise API.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Ruby libraries",
+          "entries": [
+            {
+              "name": "readwise-ruby",
+              "url": "https://github.com/joshbeckman/readwise-ruby",
+              "description": "A minimal Readwise API client and highlight parsing library.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "JavaScript & TypeScript libraries",
+          "entries": [
+            {
+              "name": "readwise-reader-api",
+              "url": "https://github.com/Scarvy/readwise-reader-api",
+              "description": "An unofficial JS/TS client for the Readwise Reader API.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Rust libraries",
+          "entries": [
+            {
+              "name": "readwise",
+              "url": "https://github.com/terror/readwise",
+              "description": "A Rust wrapper for the Readwise API.",
+              "products": [
+                "Readwise"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Guides & community",
+      "description": "Find official updates, tutorials, newsletters, help, and places to meet other Readwise users.",
+      "sections": [
+        {
+          "title": "Official channels",
+          "entries": [
+            {
+              "name": "Blog",
+              "url": "https://blog.readwise.io/",
+              "description": "The official Readwise blog.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "YouTube",
+              "url": "https://www.youtube.com/@readwise-official/playlists",
+              "description": "The official Readwise YouTube channel.",
+              "entries": [
+                {
+                  "name": "Onboarding Materials",
+                  "url": "https://www.youtube.com/playlist?list=PLF-dRXiEENypisIeJV4aik6NSNfoM3VI1",
+                  "description": "A tutorial on how to set up and use Reader.",
+                  "products": [
+                    "Readwise",
+                    "Reader"
+                  ]
+                }
+              ],
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Help, feedback & community",
+          "entries": [
+            {
+              "name": "Customer Feedback & Feature Request Board",
+              "url": "https://readwise.canny.io/",
+              "description": "The official customer feedback page.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "FAQ",
+              "url": "https://help.readwise.io/",
+              "description": "The official Readwise FAQ page.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "r/readwise",
+              "url": "https://www.reddit.com/r/readwise/",
+              "description": "The official subreddit moderated by the Readwise team.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "Readwise Community Server (RCS)",
+              "url": "https://discord.gg/readwise",
+              "description": "The official Discord server.",
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Newsletters & guides",
+          "entries": [
+            {
+              "name": "Wisereads",
+              "url": "https://wise.readwise.io/",
+              "description": "A weekly newsletter featuring the most highlighted documents in Readwise during the past week.",
+              "links": [
+                {
+                  "name": "RSS",
+                  "url": "https://wise.readwise.io/feed/"
+                }
+              ],
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "WiseUp!",
+              "url": "https://wiseup.readwise.io/",
+              "description": "A weekly newsletter designed to help you make the most of Readwise and Reader.",
+              "links": [
+                {
+                  "name": "RSS",
+                  "url": "https://wiseup.readwise.io/rss/"
+                }
+              ],
+              "products": [
+                "Readwise",
+                "Reader"
+              ]
+            },
+            {
+              "name": "Reader Filter Guide 📖",
+              "url": "https://readwise.notion.site/readwise/Reader-Filtering-Guide-d4b249df2eaa492283099ec2a3551640",
+              "description": "A how-to guide for document filtering and syntax in Reader.",
+              "products": [
+                "Reader"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

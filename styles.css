@@ -134,8 +134,8 @@ button {
 }
 .category {
     display: flex;
-    justify-content: space-between;
-    gap: 12px;
+    align-items: center;
+    gap: 9px;
     width: 100%;
     text-align: left;
     padding: 10px 12px;
@@ -155,15 +155,45 @@ button {
     background: var(--soft-blue);
     font-weight: 600;
 }
-.category span:last-child {
+.category-count {
     font-size: 11px;
     padding-top: 2px;
     font-weight: 400;
     flex-shrink: 0;
+    margin-left: auto;
 }
-.category span:first-child {
+.category-label {
     min-width: 0;
     overflow-wrap: anywhere;
+}
+.section-icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    padding: 4px;
+    border-radius: 6px;
+    color: #1d4ed8;
+    background: rgb(147 197 253 / 50%);
+}
+.category-select-wrap {
+    position: relative;
+}
+#mobile-category-icon {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    color: var(--muted);
+    pointer-events: none;
+}
+.mobile-categories #category-select {
+    padding-left: 45px;
+}
+#results-title {
+    display: flex;
+    align-items: center;
+    gap: 9px;
 }
 .sidebar-note {
     padding: 25px 12px 0;
@@ -289,6 +319,15 @@ select {
     margin: 0;
     white-space: nowrap;
 }
+.category-summary {
+    color: var(--muted);
+    font-size: 13px;
+    max-width: 70ch;
+    margin: -6px 0 20px;
+}
+.category-summary p {
+    margin: 0;
+}
 .projects {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -350,6 +389,33 @@ select {
     font-size: 11px;
     margin: 10px 0 0;
     color: var(--muted);
+}
+.product-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 14px;
+}
+.product-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+.product-pill svg {
+    flex-shrink: 0;
+}
+.product-readwise {
+    color: #79520d;
+    background: #fcf3dd;
+}
+.product-reader {
+    color: #315789;
+    background: #edf3fc;
 }
 .empty {
     padding: 50px 24px;

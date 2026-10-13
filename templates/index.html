@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+      content="Find apps, plugins, integrations, and resources for Readwise and Reader. Search the community-curated Awesome Readwise directory.">
+    <meta name="theme-color" content="#ffffff">
+    <title>Awesome Readwise — apps, tools & integrations</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to projects</a>
+    <header class="header">
+      <a class="brand"
+        href="index.html"><span class="brand-mark" aria-hidden="true">R</span><span>Awesome Readwise</span></a>
+      <nav
+        aria-label="Useful links"><a href="https://docs.readwise.io/">Readwise docs</a><a href="https://github.com/Scarvy/awesome-readwise">View on GitHub <span aria-hidden="true">↗</span></a></nav>
+    </header>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="sidebar-content">
+        <nav id="categories" aria-label="Project categories">
+          <h2>Browse the directory</h2>
+        </nav>
+        <div class="mobile-categories" hidden>
+          <label for="category-select">Browse the directory</label>
+          <div class="category-select-wrap"><span id="mobile-category-icon" aria-hidden="true"></span><select id="category-select"><option value="">All projects &amp; resources</option></select></div>
+        </div>
+        <div
+          class="sidebar-note"><p>A directory built by the Readwise community.</p><a href="https://github.com/Scarvy/awesome-readwise#contributing">Suggest a project <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </aside>
+      <main id="main">
+        <div class="intro">
+          <p class="breadcrumb">Community directory</p>
+          <h1>Get more from Readwise.</h1>
+          <p>Discover apps, plugins, and tools that connect your reading to the things you do next.</p>
+          <p
+            class="community">For Readwise and Reader. Curated by the community.</p>
+        </div>
+        <form id="filters" class="filters" role="search" hidden>
+          <label class="sr-only" for="search">Search projects</label>
+          <div
+            class="search-wrap"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="search" type="search" placeholder="Search projects, apps, or something you want to do…" autocomplete="off"><kbd aria-hidden="true">/</kbd></div>
+          <div
+            class="filter-row"><div><label for="topic">App or topic</label><select id="topic"><option value="">All apps & topics</option></select></div><div><label for="sort">Sort by</label><select id="sort"><option value="directory">Directory order</option><option value="name">Name: A–Z</option></select></div><button type="button" id="reset">Clear filters</button></div>
+        </form>
+        <noscript><p class="notice">Browse all projects below. Enable JavaScript to search and filter the directory.</p></noscript>
+        <div class="results-heading">
+          <h2 id="results-title">All projects & resources</h2>
+          <p id="result-count" role="status" aria-live="polite"
+            aria-atomic="true"></p>
+        </div>
+      <div id="category-summary" class="category-summary">
+        <p data-category-summary="">Browse by what you want to do, or search for an app you already use.</p>
+        {{categorySummaries}}
+      </div>
+      <div id="projects" class="projects">
+          <!-- projects:start -->
+{{projects}}
+<!-- projects:end -->
+        </div>
+        <div id="empty" class="empty"
+          hidden><h3>No projects found</h3><p>Try a different search, or clear your filters to browse the full directory.</p><button type="button" id="empty-reset">Clear filters</button></div>
+        <footer><p>An independent community list. Not affiliated with Readwise.</p><a href="https://github.com/Scarvy/awesome-readwise#contributing">Help improve this directory</a></footer>
+      </main>
+    </div>
+  </body>
+</html>
