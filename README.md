@@ -2,8 +2,6 @@
 
 A curated list of awesome [Readwise](https://readwise.io/) and [Reader](https://readwise.io/read) libraries, plugins, software, and resources. For official software, visit [Readwise.io's GitHub Page](https://github.com/readwiseio).
 
-<!-- Generated from catalog.json. Edit the catalog, then run node scripts/build-site.mjs. -->
-
 - [Awesome Readwise](#awesome-readwise)
   - [Official apps](#official-apps)
   - [Imports](#imports)
@@ -150,7 +148,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Google Docs
 
-- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) *(Reader)* - Import Google Docs into Reader (archived).
+- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) *(Reader)* **Archived** - Import Google Docs into Reader (archived).
 
 ### JustRead
 
@@ -190,7 +188,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### News & RSS feeds
 
-- [miniflux-to-reader](https://github.com/th1nkful/miniflux-to-reader) *(Reader)* - Export Miniflux articles to Readwise Reader.
+- [miniflux-to-reader](https://github.com/th1nkful/miniflux-to-reader) *(Reader)* **Archived** - Export Miniflux articles to Readwise Reader.
 - [Readform](https://github.com/fr0der1c/Readform) *(Reader)* - Send full articles from paywalled news websites to Reader feed.
 
 ### Obsidian
@@ -233,7 +231,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Wallabag
 
-- [wallabag2readwise](https://github.com/rwxd/wallabag2readwise) *(Readwise)* - Export / synchronize Wallabag annotations to Readwise highlights.
+- [wallabag2readwise](https://github.com/rwxd/wallabag2readwise) *(Readwise)* **Archived** - Export / synchronize Wallabag annotations to Readwise highlights.
 
 ### Weread
 
@@ -343,7 +341,7 @@ Read, manage your library, and revisit highlights.
 
 ### KOReader
 
-- [readwisereader](https://github.com/tomtom800/readwisereader) *(Readwise + Reader)* - A plugin to sync documents to KOReader.
+- [readwisereader](https://github.com/tomtom800/readwisereader) *(Readwise + Reader)* **Archived** - A plugin to sync documents to KOReader.
 
 ### Reader apps & customization
 
@@ -456,7 +454,7 @@ Build your own integrations with API documentation, client libraries, and comman
 
 ### Python libraries
 
-- [pyreadwise](https://github.com/rwxd/pyreadwise) *(Readwise)* - A Python module for using the Readwise API.
+- [pyreadwise](https://github.com/rwxd/pyreadwise) *(Readwise)* **Archived** - A Python module for using the Readwise API.
 - [readwise-api](https://github.com/floscha/readwise-api) *(Reader)* - An unofficial Python client for the Readwise Reader API.
 
 ### Go libraries
@@ -503,8 +501,6 @@ Find official updates, tutorials, newsletters, help, and places to meet other Re
 Contributions are always welcome!
 
 1. Fork this repository on GitHub.
-2. Add your project to the appropriate section in `catalog.json`, with a name, URL, and concise description.
-3. Run `node scripts/build-site.mjs` to regenerate `README.md` and `index.html`.
-4. Submit a GitHub pull request with the catalog and both generated files.
-
-See [WEBSITE.md](WEBSITE.md) for the catalog format and website setup.
+2. Edit this README to add your project to the appropriate section, with a name, URL, and concise description.
+3. Include `*(Readwise)*`, `*(Reader)*`, or `*(Readwise + Reader)*` after the link when you know which products it supports.
+4. Submit a GitHub pull request. No installation or build step is needed.
