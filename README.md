@@ -1,106 +1,18 @@
-# Awesome Readwise
+# Awesome Readwise [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of awesome [Readwise](https://readwise.io/) and [Reader](https://readwise.io/read) libraries, plugins, software, and resources. For official software, visit [Readwise.io's GitHub Page](https://github.com/readwiseio).
+A curated list of libraries, plugins, software, and resources for Readwise and its read-it-later app, Reader. For official software, visit [Readwise's GitHub page](https://github.com/readwiseio). *(Readwise)*, *(Reader)*, and *(Readwise + Reader)* say which product an entry works with, and **Archived** marks projects their authors no longer maintain.
 
-- [Awesome Readwise](#awesome-readwise)
-  - [Official apps](#official-apps)
-  - [Imports](#imports)
-  - [Exports](#exports)
-  - [Backups](#backups)
-  - [Reading & highlights](#reading--highlights)
-  - [Automation & sharing](#automation--sharing)
-  - [AI & assistants](#ai--assistants)
-  - [Developer tools](#developer-tools)
-  - [Guides & community](#guides--community)
-  - [Contributing](#contributing)
+## Contents
 
-<details>
-<summary>Browse all apps and topics</summary>
-
-  - [Official apps](#official-apps)
-  - [Imports](#imports)
-    - [Book summaries](#book-summaries)
-    - [Browser capture & actions](#browser-capture--actions)
-    - [Calibre](#calibre)
-    - [Diigo](#diigo)
-    - [Discord](#discord)
-    - [Drafts](#drafts)
-    - [Google Docs](#google-docs)
-    - [JustRead](#justread)
-    - [Kindle](#kindle)
-    - [Kobo](#kobo)
-    - [LiquidText](#liquidtext)
-    - [Local highlights](#local-highlights)
-    - [Logseq](#logseq)
-    - [Mastodon](#mastodon)
-    - [Moon+ Reader](#moon-reader)
-    - [News & RSS feeds](#news--rss-feeds)
-    - [Obsidian](#obsidian)
-    - [Podcasts](#podcasts)
-    - [Raindrop](#raindrop)
-    - [reMarkable](#remarkable)
-    - [Scribd](#scribd)
-    - [Shortcuts for iPhone & iPad](#shortcuts-for-iphone--ipad)
-    - [Telegram](#telegram)
-    - [Twitter](#twitter)
-    - [Wallabag](#wallabag)
-    - [Weread](#weread)
-    - [Zotero](#zotero)
-  - [Exports](#exports)
-    - [Amplenote](#amplenote)
-    - [Anki](#anki)
-    - [Bear](#bear)
-    - [Craft](#craft)
-    - [Datasette](#datasette)
-    - [Discord](#discord-1)
-    - [EPUB & Word](#epub--word)
-    - [Local Markdown files](#local-markdown-files)
-    - [Logseq](#logseq-1)
-    - [Mem](#mem)
-    - [Obsidian](#obsidian-1)
-    - [Pinboard](#pinboard)
-    - [RemNote](#remnote)
-    - [Roam](#roam)
-    - [Supernote](#supernote)
-    - [Tana](#tana)
-    - [Ulysses](#ulysses)
-    - [Workflowy](#workflowy)
-  - [Backups](#backups)
-    - [AWS S3](#aws-s3)
-  - [Reading & highlights](#reading--highlights)
-    - [KOReader](#koreader)
-    - [Reader apps & customization](#reader-apps--customization)
-    - [Reader library management](#reader-library-management)
-    - [Reading habits](#reading-habits)
-    - [Revisit highlights](#revisit-highlights)
-  - [Automation & sharing](#automation--sharing)
-    - [Alfred](#alfred)
-    - [Browser capture & actions](#browser-capture--actions-1)
-    - [LaunchBar](#launchbar)
-    - [Raycast](#raycast)
-    - [Shortcuts for iPhone & iPad](#shortcuts-for-iphone--ipad-1)
-  - [AI & assistants](#ai--assistants)
-    - [Agent skills](#agent-skills)
-    - [Chat & search](#chat--search)
-    - [Command-line assistants](#command-line-assistants)
-    - [Ghostreader prompts](#ghostreader-prompts)
-    - [Highlight tagging](#highlight-tagging)
-    - [MCP servers](#mcp-servers)
-  - [Developer tools](#developer-tools)
-    - [API documentation](#api-documentation)
-    - [API collections](#api-collections)
-    - [Command-line tools](#command-line-tools)
-    - [Python libraries](#python-libraries)
-    - [Go libraries](#go-libraries)
-    - [Ruby libraries](#ruby-libraries)
-    - [JavaScript & TypeScript libraries](#javascript--typescript-libraries)
-    - [Rust libraries](#rust-libraries)
-  - [Guides & community](#guides--community)
-    - [Official channels](#official-channels)
-    - [Help, feedback & community](#help-feedback--community)
-    - [Newsletters & guides](#newsletters--guides)
-
-</details>
+- [Official apps](#official-apps)
+- [Imports](#imports)
+- [Exports](#exports)
+- [Backups](#backups)
+- [Reading & highlights](#reading--highlights)
+- [Automation & sharing](#automation--sharing)
+- [AI & assistants](#ai--assistants)
+- [Developer tools](#developer-tools)
+- [Guides & community](#guides--community)
 
 ## Official apps
 
@@ -143,12 +55,12 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Drafts
 
-- [Drafts - Readwise](https://actions.getdrafts.com/a/1fl) *(Readwise)* - add highlights from Draft to Readwise.
-- [Drafts - Readwise Reader](https://actions.getdrafts.com/a/2E9) *(Reader)* - add highlights from Draft to Reader.
+- [Drafts - Readwise](https://actions.getdrafts.com/a/1fl) *(Readwise)* - Add highlights from Drafts to Readwise.
+- [Drafts - Readwise Reader](https://actions.getdrafts.com/a/2E9) *(Reader)* - Add highlights from Drafts to Reader.
 
 ### Google Docs
 
-- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) *(Reader)* **Archived** - Import Google Docs into Reader (archived).
+- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) *(Reader)* **Archived** - Import Google Docs into Reader.
 
 ### JustRead
 
@@ -211,15 +123,15 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Scribd
 
-- [scribd-readwise-integration](https://github.com/micahlt/scribd-readwise-integration) *(Readwise)* - Send highlights from Scibd to Readwise.
+- [scribd-readwise-integration](https://github.com/micahlt/scribd-readwise-integration) *(Readwise)* - Send highlights from Scribd to Readwise.
 
 ### Shortcuts for iPhone & iPad
 
 - [Batch Save to Readwise Reader](https://www.icloud.com/shortcuts/ba4101ca05ce4a5ebccb857999287a78) *(Reader)* - Batch saves links to Readwise Reader.
-- [Save to Readwise Reader](https://www.icloud.com/shortcuts/1b0d4bc72603483cbac0a559844713d1) *(Reader)* - Takes text input to search within Readwise.
+- [Save to Readwise Reader](https://www.icloud.com/shortcuts/1b0d4bc72603483cbac0a559844713d1) *(Reader)* - Saves an item to Readwise Reader.
 
 > Note: All of the shortcuts listed above were created by Chris.sk and were last updated on **2023-09-16**.
-> These shortcuts may become outdated over time, so please refer to the Discord conversation for the most recent updates. [here](https://discord.com/channels/886992134505398314/1092171483792556182).
+> They may go out of date, so check the [Discord conversation](https://discord.com/channels/886992134505398314/1092171483792556182) for the latest versions.
 
 ### Telegram
 
@@ -227,7 +139,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Twitter
 
-- [SaveToReadwiseReaderOnTwitter](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter) *(Reader)* - save tweets to Readwise Reader.
+- [SaveToReadwiseReaderOnTwitter](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter) *(Reader)* - Save tweets to Readwise Reader.
 
 ### Wallabag
 
@@ -260,11 +172,11 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### Bear
 
-- [Bear Note App Integration](https://benbailey.me/2023/06/03/how-i-sync.html) *(Readwise)* - User-built RW 1.0 integration with the Bear Note App.
+- [Bear Note App Integration](https://benbailey.me/2023/06/03/how-i-sync.html) *(Readwise)* - A user-built integration that syncs highlights to the Bear note app.
 
 ### Craft
 
-- [readwise-craft-extension](https://github.com/mattflux/readwise-craft-extension?tab=readme-ov-file) *(Readwise)* - An extension to import highlight to craft.
+- [readwise-craft-extension](https://github.com/mattflux/readwise-craft-extension?tab=readme-ov-file) *(Readwise)* - A Craft extension for importing Readwise highlights.
 
 ### Datasette
 
@@ -321,7 +233,7 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### Ulysses
 
-- [readwise-ulusses](https://github.com/terror/readwise-ulysses) *(Readwise)* - Sync highlights from Readwise to Ulysses.
+- [readwise-ulysses](https://github.com/terror/readwise-ulysses) *(Readwise)* - Sync highlights from Readwise to Ulysses.
 
 ### Workflowy
 
@@ -346,23 +258,23 @@ Read, manage your library, and revisit highlights.
 ### Reader apps & customization
 
 - [enhanced-readwise-reader](https://github.com/sodastereo/enhanced-readwise-reader) *(Reader)* - An enhanced version of the Readwise Reader UI for the Arc browser Boost.
-- [readwise-list](https://github.com/rockiedo/readwise-lite) *(Readwise)* - A minimal version of the Readwise app.
+- [readwise-lite](https://github.com/rockiedo/readwise-lite) *(Readwise)* - A cross-platform Readwise client built with Flutter.
 - [readwise-reader-desktop](https://github.com/ondrejfuhrer/readwise-reader-desktop) *(Reader)* - A simple Electron app for the Readwise Reader web application.
 
 ### Reader library management
 
-- [readwise-reader-management](https://github.com/LZong-tw/readwise-reader-management) *(Reader)* - A CLI-based tool to manage documents in Readwise, currently focus on bulk duplicate deletions.
+- [readwise-reader-management](https://github.com/LZong-tw/readwise-reader-management) *(Reader)* - A CLI-based tool to manage documents in Readwise, currently focused on bulk duplicate deletions.
 - [readwise-reader-filter](https://github.com/volker-fr/readwise-reader-filter) *(Reader)* - A CLI tool to filter and manage Readwise Reader feed entries by configurable rules.
 
 ### Reading habits
 
-- [Beeminder](https://www.beeminder.com/readwisereader) *(Reader)* - Beeminder, a self-tracker with commitment contracts.
+- [Beeminder](https://www.beeminder.com/readwisereader) *(Reader)* - Self-tracker with commitment contracts.
   - [Beeminder Blog](https://blog.beeminder.com/readwise/) *(Reader)* - A blog post discussing the integration.
 
 ### Revisit highlights
 
 - [readwise-feed](https://github.com/jckw/readwise-feed) *(Readwise)* - A passive social media feed of user's reading activity.
-- [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) *(Readwise)* - A Next.js app that generators quotes from Readwise highlights.
+- [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) *(Readwise)* - A Next.js app that generates quotes from Readwise highlights.
 - [Taco Digest](https://tacodigest.com/readwise-to-email) *(Readwise)* - A personal email digest that shows your Readwise Daily Review alongside your newsletters, RSS feeds and other sources.
 
 ## Automation & sharing
@@ -383,18 +295,18 @@ Use launchers, shortcuts, and browser tools to work with your library.
 
 ### Raycast
 
-- [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) *(Reader)* - extension to interact with Reader.
-- [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) *(Readwise)* - extension to interact with Readwise.
+- [readwise-reader](https://github.com/raycast/extensions/tree/main/extensions/readwise-reader) *(Reader)* - Extension to interact with Reader.
+- [readwise](https://github.com/raycast/extensions/tree/main/extensions/readwise) *(Readwise)* - Extension to interact with Readwise.
 
 ### Shortcuts for iPhone & iPad
 
 - [Readwise Reader Search](https://www.icloud.com/shortcuts/3f7d49fb62704499ba3b97128c06c383) *(Reader)* - Takes text input to search within Readwise Reader.
-- [Readwise Search](https://www.icloud.com/shortcuts/9536fd1b96c44150ac0255e8a7bdecbc) *(Readwise)*
+- [Readwise Search](https://www.icloud.com/shortcuts/9536fd1b96c44150ac0255e8a7bdecbc) *(Readwise)* - Takes text input to search within Readwise.
 - [Show Latest Readwise Highlights](https://www.icloud.com/shortcuts/976c4d2059ea4e869a9e25a648cba2f4) *(Readwise)* - Displays your latest Readwise highlights.
 - [Show Readwise Highlights for Tag](https://www.icloud.com/shortcuts/d6e98b5046eb450eb0aceb5234a8b721) *(Readwise)* - Display Readwise highlights for a specific tag.
 
 > Note: All of the shortcuts listed above were created by Chris.sk and were last updated on **2023-09-16**.
-> These shortcuts may become outdated over time, so please refer to the Discord conversation for the most recent updates. [here](https://discord.com/channels/886992134505398314/1092171483792556182).
+> They may go out of date, so check the Discord conversation linked in the Shortcuts section under Imports for the latest versions.
 
 ## AI & assistants
 
@@ -402,8 +314,8 @@ Chat with highlights, use AI assistants, and connect agents through skills and M
 
 ### Agent skills
 
-- [readwise-skills](https://github.com/readwiseio/readwise-skills) *(Readwise + Reader)* - The official agent skills from RW.
-- [readwise-skill](https://github.com/ryanlyn/readwise-skill) *(Readwise + Reader)* - A collection of agent skills and CLI for RW + Reader.
+- [readwise-skills](https://github.com/readwiseio/readwise-skills) *(Readwise + Reader)* - The official agent skills from Readwise.
+- [readwise-skill](https://github.com/ryanlyn/readwise-skill) *(Readwise + Reader)* - A collection of agent skills and a CLI for Readwise and Reader.
 
 ### Chat & search
 
@@ -414,7 +326,7 @@ Chat with highlights, use AI assistants, and connect agents through skills and M
 
 ### Command-line assistants
 
-- [readwise](https://github.com/thoreinstein/readwise) *(Reader)* - A Gemini CLI extension for interfacing with your RW Reader highlights.
+- [readwise](https://github.com/thoreinstein/readwise) *(Reader)* - A Gemini CLI extension for working with your Reader highlights.
 
 ### Ghostreader prompts
 
@@ -426,11 +338,10 @@ Chat with highlights, use AI assistants, and connect agents through skills and M
 
 ### MCP servers
 
-- [readwise-mcp](https://github.com/readwiseio/readwise-mcp) *(Readwise + Reader)* - The official RW MCP (Deprecated)
-- [readwise-mcp-enhanced](https://github.com/arnaldo-delisio/readwise-mcp-enhanced) *(Readwise + Reader)* - A MCP server unifying RW Reader + RW with text processing and context optimization.
-- [readwise-mcp](https://www.npmjs.com/package/@readwise/readwise-mcp) *(Readwise + Reader)* - the official Readwise MCP server.
+- [readwise-mcp](https://github.com/readwiseio/readwise-mcp) *(Readwise + Reader)* **Archived** - The original official MCP server, replaced by the hosted Readwise MCP.
+- [readwise-mcp-enhanced](https://github.com/arnaldo-delisio/readwise-mcp-enhanced) *(Readwise + Reader)* - An MCP server for Readwise and Reader with text processing and context optimization.
+- [Readwise MCP](https://readwise.io/mcp) *(Readwise + Reader)* - The official hosted MCP server.
 - [readwise-mcp-http-server](https://github.com/CaseyRo/readwise-mcp-http-server) *(Readwise)* - A Node.js HTTP server that provides proper MCP over HTTP.
-- [remote-readwise-mcp](https://github.com/mayankbohra/remote-readwise-mcp) *(Readwise)* - a Python MCP server.
 
 ## Developer tools
 
@@ -438,8 +349,8 @@ Build your own integrations with API documentation, client libraries, and comman
 
 ### API documentation
 
-- [Readwise](https://readwise.io/api_deets) *(Readwise)*
-- [Readwise Reader](https://readwise.io/reader_api) *(Reader)*
+- [Readwise](https://readwise.io/api_deets) *(Readwise)* - API for reading and creating highlights.
+- [Readwise Reader](https://readwise.io/reader_api) *(Reader)* - API for saving, listing, and updating documents in Reader.
 
 ### API collections
 
@@ -448,10 +359,10 @@ Build your own integrations with API documentation, client libraries, and comman
 
 ### Command-line tools
 
-- [readwise-cli](https://github.com/readwiseio/readwise-cli) *(Readwise + Reader)* - The official RW CLI.
+- [readwise-cli](https://github.com/readwiseio/readwise-cli) *(Readwise + Reader)* - The official Readwise CLI.
 - [readwise-reader-cli](https://github.com/Scarvy/readwise-reader-cli) *(Reader)* - A Python-based CLI for Readwise Reader.
-- [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) *(Reader)* - A TS-based CLI for RW Reader API.
-- [readwise-rs](https://github.com/prasincs/readwise-rs) *(Readwise)* - A Rust-based CLI for RW.
+- [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) *(Reader)* - A TypeScript CLI for the Reader API.
+- [readwise-rs](https://github.com/prasincs/readwise-rs) *(Readwise)* - A Rust CLI for Readwise.
 
 ### Python libraries
 
@@ -480,28 +391,23 @@ Find official updates, tutorials, newsletters, help, and places to meet other Re
 
 ### Official channels
 
-- [Blog](https://blog.readwise.io/) *(Readwise + Reader)* - The official Readwise blog.
-- [YouTube](https://www.youtube.com/@readwise-official/playlists) *(Readwise + Reader)* - The official Readwise YouTube channel.
-  - [Onboarding Materials](https://www.youtube.com/playlist?list=PLF-dRXiEENypisIeJV4aik6NSNfoM3VI1) *(Readwise + Reader)* - A tutorial on how to set up and use Reader.
+- [Blog](https://blog.readwise.io/) - The official Readwise blog.
+- [YouTube](https://www.youtube.com/@readwise-official/playlists) - The official Readwise YouTube channel.
+  - [Onboarding Materials](https://www.youtube.com/playlist?list=PLF-dRXiEENypisIeJV4aik6NSNfoM3VI1) - A tutorial on how to set up and use Reader.
 
 ### Help, feedback & community
 
-- [Customer Feedback & Feature Request Board](https://readwise.canny.io/) *(Readwise + Reader)* - The official customer feedback page.
-- [FAQ](https://help.readwise.io/) *(Readwise + Reader)* - The official Readwise FAQ page.
-- [r/readwise](https://www.reddit.com/r/readwise/) *(Readwise + Reader)* - The official subreddit moderated by the Readwise team.
-- [Readwise Community Server (RCS)](https://discord.gg/readwise) *(Readwise + Reader)* - The official Discord server.
+- [Customer Feedback & Feature Request Board](https://readwise.canny.io/) - The official customer feedback page.
+- [FAQ](https://help.readwise.io/) - The official Readwise FAQ page.
+- [r/readwise](https://www.reddit.com/r/readwise/) - The official subreddit moderated by the Readwise team.
+- [Readwise Community Server (RCS)](https://discord.gg/readwise) - The official Discord server.
 
 ### Newsletters & guides
 
-- [Wisereads](https://wise.readwise.io/) ([RSS](https://wise.readwise.io/feed/)) *(Readwise + Reader)* - A weekly newsletter featuring the most highlighted documents in Readwise during the past week.
-- [WiseUp!](https://wiseup.readwise.io/) ([RSS](https://wiseup.readwise.io/rss/)) *(Readwise + Reader)* - A weekly newsletter designed to help you make the most of Readwise and Reader.
-- [Reader Filter Guide 📖](https://readwise.notion.site/readwise/Reader-Filtering-Guide-d4b249df2eaa492283099ec2a3551640) *(Reader)* - A how-to guide for document filtering and syntax in Reader.
+- [Wisereads](https://wise.readwise.io/) ([RSS](https://wise.readwise.io/feed/)) - A weekly newsletter featuring the most highlighted documents in Readwise during the past week.
+- [WiseUp!](https://wiseup.readwise.io/) ([RSS](https://wiseup.readwise.io/rss/)) - A weekly newsletter designed to help you make the most of Readwise and Reader.
+- [Reader Filter Guide 📖](https://readwise.notion.site/readwise/Reader-Filtering-Guide-d4b249df2eaa492283099ec2a3551640) - A how-to guide for document filtering and syntax in Reader.
 
 ## Contributing
 
-Contributions are always welcome!
-
-1. Fork this repository on GitHub.
-2. Edit this README to add your project to the appropriate section, with a name, URL, and concise description.
-3. Include `*(Readwise)*`, `*(Reader)*`, or `*(Readwise + Reader)*` after the link when you know which products it supports.
-4. Submit a GitHub pull request. No installation or build step is needed.
+Additions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
