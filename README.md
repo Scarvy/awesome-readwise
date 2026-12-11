@@ -229,6 +229,10 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 - [readwise-ulysses](https://github.com/terror/readwise-ulysses) ![Stars](https://img.shields.io/github/stars/terror/readwise-ulysses?style=social) *(Highlights)* - Sync highlights from Readwise to Ulysses.
 
+### VoxCarrel
+
+- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) *(Highlights)* - A Mac library manager for audiobooks, ebooks, and comics that imports Readwise highlights and attaches them to the matching books.
+
 ### Workflowy
 
 - [readwise-workflowy-integration](https://github.com/zackdn/readwise-workflowy-integration) ![Stars](https://img.shields.io/github/stars/zackdn/readwise-workflowy-integration?style=social) *(Highlights)* - Import Readwise notes directly into Workflowy. ([demo](https://github.com/user-attachments/assets/b325323e-0e2c-4efe-b46f-a831f1d7d6c3))
