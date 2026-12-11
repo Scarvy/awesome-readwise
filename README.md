@@ -363,6 +363,7 @@ Read, manage your library, and revisit highlights.
 
 - [readwise-feed](https://github.com/jckw/readwise-feed) *(Readwise)* - A passive social media feed of user's reading activity.
 - [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) *(Readwise)* - A Next.js app that generators quotes from Readwise highlights.
+- [Taco Digest](https://tacodigest.com/readwise-to-email) *(Readwise)* - A personal email digest that shows your Readwise Daily Review alongside your newsletters, RSS feeds and other sources.
 
 ## Automation & sharing
 
