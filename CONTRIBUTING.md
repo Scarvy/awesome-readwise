@@ -14,6 +14,7 @@ Open a pull request that adds one line to the right section of `README.md`:
 - **Say which app it works with** by putting `*(Highlights)*`, `*(Reader)*`, `*(Books)*`, or `*(Highlights + Reader)*` right after the link. Leave it off for resources that cover all of Readwise, such as the official docs.
 - **Write a plain description.** Start with a capital letter, end with a period, and don't repeat the project's name. "Syncs Kobo annotations to Readwise." works; "kobo-sync is an awesome tool that…" doesn't.
 - **Add a demo if you have one.** If the project's README has a GIF, video, or screenshot of it working, add ` ([demo](link))` after the description.
+- **Leave off the star badge.** A workflow adds one to every GitHub repository after your change is merged.
 - **List new entries at the end of their section.**
 
 ## What belongs here
@@ -36,6 +37,13 @@ Before opening a pull request, you can check formatting such as link style, capi
 
 ```sh
 npx awesome-lint
+```
+
+After a change to `README.md` is merged into `main`, the Stars workflow runs `scripts/update_stars.py` to add any missing star badges and commits the result. To run it yourself:
+
+```sh
+python3 scripts/update_stars.py
+python3 -m unittest discover -s scripts -p 'test_*.py'
 ```
 
 ## License

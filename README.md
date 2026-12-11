@@ -25,23 +25,23 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Book summaries
 
-- [Blinkist-to-Readwise](https://github.com/tibobrc/Blinkist-to-Readwise) *(Highlights)* - Export highlights to Readwise.
-- [shortform-to-readwise](https://github.com/nicolevanderhoeven/shortform-to-readwise) *(Highlights)* - Import highlights from Shortform.com.
+- [Blinkist-to-Readwise](https://github.com/tibobrc/Blinkist-to-Readwise) ![Stars](https://img.shields.io/github/stars/tibobrc/Blinkist-to-Readwise?style=social) *(Highlights)* - Export highlights to Readwise.
+- [shortform-to-readwise](https://github.com/nicolevanderhoeven/shortform-to-readwise) ![Stars](https://img.shields.io/github/stars/nicolevanderhoeven/shortform-to-readwise?style=social) *(Highlights)* - Import highlights from Shortform.com.
 
 ### Browser capture & actions
 
-- [comments-to-readwise](https://github.com/marcus-crane/comments-to-readwise) *(Highlights)* - A basic extension for sending comments to Readwise as "tweets". ([demo](https://github.com/marcus-crane/comments-to-readwise/blob/main/docs/example.png))
-- [plus-readwise](https://github.com/jchen1/plus-readwise) *(Highlights)* - Save snippets from the browser to Readwise.
+- [comments-to-readwise](https://github.com/marcus-crane/comments-to-readwise) ![Stars](https://img.shields.io/github/stars/marcus-crane/comments-to-readwise?style=social) *(Highlights)* - A basic extension for sending comments to Readwise as "tweets". ([demo](https://github.com/marcus-crane/comments-to-readwise/blob/main/docs/example.png))
+- [plus-readwise](https://github.com/jchen1/plus-readwise) ![Stars](https://img.shields.io/github/stars/jchen1/plus-readwise?style=social) *(Highlights)* - Save snippets from the browser to Readwise.
 - [PopClip](https://www.popclip.app/extensions/#q=readwise) *(Highlights)* - Instant text actions to save highlights to Readwise.
 
 ### Calibre
 
-- [calibre-plugin-readwise](https://github.com/iamwillbar/calibre-plugin-readwise) *(Highlights)* - An export plugin for Calibre. ([demo](https://user-images.githubusercontent.com/3266447/107865551-7d952c80-6e1c-11eb-9ff3-3b8586defd68.GIF))
-- [calibre-readwise-books](https://github.com/Scarvy/calibre-readwise-books) *(Books)* - Calibre plugin for macOS that records reading sessions in the e-book viewer and syncs them, along with highlights and notes, to Readwise Books.
+- [calibre-plugin-readwise](https://github.com/iamwillbar/calibre-plugin-readwise) ![Stars](https://img.shields.io/github/stars/iamwillbar/calibre-plugin-readwise?style=social) *(Highlights)* - An export plugin for Calibre. ([demo](https://user-images.githubusercontent.com/3266447/107865551-7d952c80-6e1c-11eb-9ff3-3b8586defd68.GIF))
+- [calibre-readwise-books](https://github.com/Scarvy/calibre-readwise-books) ![Stars](https://img.shields.io/github/stars/Scarvy/calibre-readwise-books?style=social) *(Books)* - Calibre plugin for macOS that records reading sessions in the e-book viewer and syncs them, along with highlights and notes, to Readwise Books.
 
 ### Diigo
 
-- [diiggo-to-readwise](https://github.com/dexter-stpierre/diiggo-to-readwise) *(Highlights)* - Sync Diigo highlights to Readwise.
+- [diiggo-to-readwise](https://github.com/dexter-stpierre/diiggo-to-readwise) ![Stars](https://img.shields.io/github/stars/dexter-stpierre/diiggo-to-readwise?style=social) *(Highlights)* - Sync Diigo highlights to Readwise.
 
 ### Discord
 
@@ -54,7 +54,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Google Docs
 
-- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) *(Reader)* **Archived** - Import Google Docs into Reader.
+- [reader-google-docs](https://github.com/marcus-crane/reader-google-docs) ![Stars](https://img.shields.io/github/stars/marcus-crane/reader-google-docs?style=social) *(Reader)* **Archived** - Import Google Docs into Reader.
 
 ### JustRead
 
@@ -62,14 +62,14 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Kindle
 
-- [kindle2readwise](https://github.com/biokraft/kindle2readwise) *(Highlights)* - A Python app for exporting Kindle highlights to Readwise.
+- [kindle2readwise](https://github.com/biokraft/kindle2readwise) ![Stars](https://img.shields.io/github/stars/biokraft/kindle2readwise?style=social) *(Highlights)* - A Python app for exporting Kindle highlights to Readwise.
 
 ### Kobo
 
-- [kobo-to-readwise](https://github.com/zakkolar/kobo-to-readwise) *(Highlights)* - Extract highlights from Kobo devices and convert them into a CSV file for Readwise.
-- [kobo_readwise](https://github.com/taiansu/kobo_readwise) *(Highlights)* - Send Kobo eReader bookmarks to Readwise.
-- [kobwise](https://github.com/osteel/kobwise) *(Highlights)* - Convert Kobo annotations into Readwise highlights. ([demo](https://github.com/osteel/kobwise/blob/main/art/preview.png))
-- [october](https://github.com/marcus-crane/october) *(Highlights)* - A simple GUI for retrieving Kobo highlights and syncing them with Readwise.
+- [kobo-to-readwise](https://github.com/zakkolar/kobo-to-readwise) ![Stars](https://img.shields.io/github/stars/zakkolar/kobo-to-readwise?style=social) *(Highlights)* - Extract highlights from Kobo devices and convert them into a CSV file for Readwise.
+- [kobo_readwise](https://github.com/taiansu/kobo_readwise) ![Stars](https://img.shields.io/github/stars/taiansu/kobo_readwise?style=social) *(Highlights)* - Send Kobo eReader bookmarks to Readwise.
+- [kobwise](https://github.com/osteel/kobwise) ![Stars](https://img.shields.io/github/stars/osteel/kobwise?style=social) *(Highlights)* - Convert Kobo annotations into Readwise highlights. ([demo](https://github.com/osteel/kobwise/blob/main/art/preview.png))
+- [october](https://github.com/marcus-crane/october) ![Stars](https://img.shields.io/github/stars/marcus-crane/october?style=social) *(Highlights)* - A simple GUI for retrieving Kobo highlights and syncing them with Readwise.
 
 ### LiquidText
 
@@ -77,29 +77,29 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Local highlights
 
-- [Readwise.md](https://github.com/bobbyhiddn/Readwise.md) *(Highlights)* - A script that pushes all quotes from a folder to Readwise.
-- [readwise-note-extractor](https://github.com/elchead/readwise-note-extractor) *(Highlights)* - Export markdown highlights to Readwise.
+- [Readwise.md](https://github.com/bobbyhiddn/Readwise.md) ![Stars](https://img.shields.io/github/stars/bobbyhiddn/Readwise.md?style=social) *(Highlights)* - A script that pushes all quotes from a folder to Readwise.
+- [readwise-note-extractor](https://github.com/elchead/readwise-note-extractor) ![Stars](https://img.shields.io/github/stars/elchead/readwise-note-extractor?style=social) *(Highlights)* - Export markdown highlights to Readwise.
 
 ### Logseq
 
-- [logseq-readwise-reader-export](https://github.com/pstuifzand/logseq-readwise-reader-export) *(Reader)* - Export blocks to Readwise Reader. ([demo](https://github.com/pstuifzand/logseq-readwise-reader-export/blob/main/export-to-readwise-with-note.png))
+- [logseq-readwise-reader-export](https://github.com/pstuifzand/logseq-readwise-reader-export) ![Stars](https://img.shields.io/github/stars/pstuifzand/logseq-readwise-reader-export?style=social) *(Reader)* - Export blocks to Readwise Reader. ([demo](https://github.com/pstuifzand/logseq-readwise-reader-export/blob/main/export-to-readwise-with-note.png))
 
 ### Mastodon
 
-- [mastobot](https://github.com/nicolevanderhoeven/mastobot) *(Highlights)* - A Mastodon bot for sending toots to Readwise. ([demo](https://github.com/nicolevanderhoeven/mastobot/blob/main/assets/mastodon-on-readwise.png))
+- [mastobot](https://github.com/nicolevanderhoeven/mastobot) ![Stars](https://img.shields.io/github/stars/nicolevanderhoeven/mastobot?style=social) *(Highlights)* - A Mastodon bot for sending toots to Readwise. ([demo](https://github.com/nicolevanderhoeven/mastobot/blob/main/assets/mastodon-on-readwise.png))
 
 ### Moon+ Reader
 
-- [mrexpt2html](https://github.com/lockcp/mrexpt2html) *(Highlights)* - Import Moon+ Reader highlights to Readwise.
+- [mrexpt2html](https://github.com/lockcp/mrexpt2html) ![Stars](https://img.shields.io/github/stars/lockcp/mrexpt2html?style=social) *(Highlights)* - Import Moon+ Reader highlights to Readwise.
 
 ### News & RSS feeds
 
-- [miniflux-to-reader](https://github.com/th1nkful/miniflux-to-reader) *(Reader)* **Archived** - Export Miniflux articles to Readwise Reader.
-- [Readform](https://github.com/fr0der1c/Readform) *(Reader)* - Send full articles from paywalled news websites to Reader feed. ([demo](https://github.com/fr0der1c/Readform/blob/master/screenshot.png))
+- [miniflux-to-reader](https://github.com/th1nkful/miniflux-to-reader) ![Stars](https://img.shields.io/github/stars/th1nkful/miniflux-to-reader?style=social) *(Reader)* **Archived** - Export Miniflux articles to Readwise Reader.
+- [Readform](https://github.com/fr0der1c/Readform) ![Stars](https://img.shields.io/github/stars/fr0der1c/Readform?style=social) *(Reader)* - Send full articles from paywalled news websites to Reader feed. ([demo](https://github.com/fr0der1c/Readform/blob/master/screenshot.png))
 
 ### Obsidian
 
-- [obsidian-readwise-reader](https://github.com/joerncodes/obsidian-readwise-reader) *(Reader)* - An Obsidian plugin to publish notes to Readwise Reader.
+- [obsidian-readwise-reader](https://github.com/joerncodes/obsidian-readwise-reader) ![Stars](https://img.shields.io/github/stars/joerncodes/obsidian-readwise-reader?style=social) *(Reader)* - An Obsidian plugin to publish notes to Readwise Reader.
 
 ### Podcasts
 
@@ -109,15 +109,15 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Raindrop
 
-- [raindrop-highlights-readwise](https://github.com/luhmann/raindrop-highlights-readwise) *(Highlights)* - Import highlights from Raindrop to Readwise.
+- [raindrop-highlights-readwise](https://github.com/luhmann/raindrop-highlights-readwise) ![Stars](https://img.shields.io/github/stars/luhmann/raindrop-highlights-readwise?style=social) *(Highlights)* - Import highlights from Raindrop to Readwise.
 
 ### reMarkable
 
-- [rextract](https://github.com/zachwick/rextract) *(Highlights)* - A toolchain for moving Remarkable highlights to Readwise.
+- [rextract](https://github.com/zachwick/rextract) ![Stars](https://img.shields.io/github/stars/zachwick/rextract?style=social) *(Highlights)* - A toolchain for moving Remarkable highlights to Readwise.
 
 ### Scribd
 
-- [scribd-readwise-integration](https://github.com/micahlt/scribd-readwise-integration) *(Highlights)* - Send highlights from Scribd to Readwise.
+- [scribd-readwise-integration](https://github.com/micahlt/scribd-readwise-integration) ![Stars](https://img.shields.io/github/stars/micahlt/scribd-readwise-integration?style=social) *(Highlights)* - Send highlights from Scribd to Readwise.
 
 ### Shortcuts for iPhone & iPad
 
@@ -129,25 +129,25 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Telegram
 
-- [readwise_telegram_bot](https://github.com/ixnet/readwise_telegram_bot) *(Highlights + Reader)* - A bot for Telegram integration.
+- [readwise_telegram_bot](https://github.com/ixnet/readwise_telegram_bot) ![Stars](https://img.shields.io/github/stars/ixnet/readwise_telegram_bot?style=social) *(Highlights + Reader)* - A bot for Telegram integration.
 
 ### Twitter
 
-- [SaveToReadwiseReaderOnTwitter](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter) *(Reader)* - Save tweets to Readwise Reader. ([demo](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter/blob/main/docs/images/tweet-saved.png))
+- [SaveToReadwiseReaderOnTwitter](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter) ![Stars](https://img.shields.io/github/stars/floriankilian/SaveToReadwiseReaderOnTwitter?style=social) *(Reader)* - Save tweets to Readwise Reader. ([demo](https://github.com/floriankilian/SaveToReadwiseReaderOnTwitter/blob/main/docs/images/tweet-saved.png))
 
 ### Wallabag
 
-- [wallabag2readwise](https://github.com/rwxd/wallabag2readwise) *(Highlights)* **Archived** - Export / synchronize Wallabag annotations to Readwise highlights.
+- [wallabag2readwise](https://github.com/rwxd/wallabag2readwise) ![Stars](https://img.shields.io/github/stars/rwxd/wallabag2readwise?style=social) *(Highlights)* **Archived** - Export / synchronize Wallabag annotations to Readwise highlights.
 
 ### Weread
 
-- [weread-to-readwise](https://github.com/wogong/weread-to-readwise) *(Highlights)* - Convert Weread notes into a CSV file compatible with Readwise.
-- [wereadwise](https://github.com/fuergaosi233/wereadwise) *(Highlights)* - Export Weread highlights to Readwise.
+- [weread-to-readwise](https://github.com/wogong/weread-to-readwise) ![Stars](https://img.shields.io/github/stars/wogong/weread-to-readwise?style=social) *(Highlights)* - Convert Weread notes into a CSV file compatible with Readwise.
+- [wereadwise](https://github.com/fuergaosi233/wereadwise) ![Stars](https://img.shields.io/github/stars/fuergaosi233/wereadwise?style=social) *(Highlights)* - Export Weread highlights to Readwise.
 
 ### Zotero
 
-- [Zotero2Readwise](https://github.com/e-alizadeh/Zotero2Readwise) *(Highlights)* - A Python library to retrieve annotations and notes from Zotero and upload them to Readwise.
-- [Zotero2Readwise-Sync](https://github.com/e-alizadeh/Zotero2Readwise-Sync) *(Highlights)* - Automated and scheduled trigger for the Zotero2Readwise Python library.
+- [Zotero2Readwise](https://github.com/e-alizadeh/Zotero2Readwise) ![Stars](https://img.shields.io/github/stars/e-alizadeh/Zotero2Readwise?style=social) *(Highlights)* - A Python library to retrieve annotations and notes from Zotero and upload them to Readwise.
+- [Zotero2Readwise-Sync](https://github.com/e-alizadeh/Zotero2Readwise-Sync) ![Stars](https://img.shields.io/github/stars/e-alizadeh/Zotero2Readwise-Sync?style=social) *(Highlights)* - Automated and scheduled trigger for the Zotero2Readwise Python library.
 
 ## Exports
 
@@ -155,14 +155,14 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### Amplenote
 
-- [readwise](https://github.com/alloy-org/readwise) *(Highlights)* - Amplenote Readwise integration.
+- [readwise](https://github.com/alloy-org/readwise) ![Stars](https://img.shields.io/github/stars/alloy-org/readwise?style=social) *(Highlights)* - Amplenote Readwise integration.
 
 ### Anki
 
-- [readwise-anki](https://github.com/mattbarlow-sg/readwise-anki) *(Highlights)* - An unofficial Readwise add-on for Anki.
-- [readwise2anki](https://github.com/ethan-butler-alight/readwise2anki) *(Highlights)* - An Anki plugin to export Readwise highlights to Anki decks.
-- [readwise2anki](https://github.com/volker-fr/readwise2anki) *(Highlights)* - A CLI tool to sync Readwise highlights to Anki using AnkiConnect.
-- [smoothbrain-anki](https://github.com/smoothbrain-ai/smoothbrain-anki) *(Highlights)* - An Anki plugin to create flashcards from Readwise highlights using the OpenAI GPT.
+- [readwise-anki](https://github.com/mattbarlow-sg/readwise-anki) ![Stars](https://img.shields.io/github/stars/mattbarlow-sg/readwise-anki?style=social) *(Highlights)* - An unofficial Readwise add-on for Anki.
+- [readwise2anki](https://github.com/ethan-butler-alight/readwise2anki) ![Stars](https://img.shields.io/github/stars/ethan-butler-alight/readwise2anki?style=social) *(Highlights)* - An Anki plugin to export Readwise highlights to Anki decks.
+- [readwise2anki](https://github.com/volker-fr/readwise2anki) ![Stars](https://img.shields.io/github/stars/volker-fr/readwise2anki?style=social) *(Highlights)* - A CLI tool to sync Readwise highlights to Anki using AnkiConnect.
+- [smoothbrain-anki](https://github.com/smoothbrain-ai/smoothbrain-anki) ![Stars](https://img.shields.io/github/stars/smoothbrain-ai/smoothbrain-anki?style=social) *(Highlights)* - An Anki plugin to create flashcards from Readwise highlights using the OpenAI GPT.
 
 ### Bear
 
@@ -170,68 +170,68 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### Craft
 
-- [readwise-craft-extension](https://github.com/mattflux/readwise-craft-extension?tab=readme-ov-file) *(Highlights)* - A Craft extension for importing Readwise highlights.
+- [readwise-craft-extension](https://github.com/mattflux/readwise-craft-extension) ![Stars](https://img.shields.io/github/stars/mattflux/readwise-craft-extension?style=social) *(Highlights)* - A Craft extension for importing Readwise highlights.
 
 ### Datasette
 
-- [readwise-to-datasette](https://github.com/iloveitaly/readwise-to-datasette) *(Highlights)* - Extract Readwise highlights into a Datasette SQLite database.
+- [readwise-to-datasette](https://github.com/iloveitaly/readwise-to-datasette) ![Stars](https://img.shields.io/github/stars/iloveitaly/readwise-to-datasette?style=social) *(Highlights)* - Extract Readwise highlights into a Datasette SQLite database.
 
 ### Discord
 
-- [readwise_to_discord](https://github.com/clement0910/readwise_to_discord) *(Highlights)* - Share notes and articles by sending Readwise data to Discord.
+- [readwise_to_discord](https://github.com/clement0910/readwise_to_discord) ![Stars](https://img.shields.io/github/stars/clement0910/readwise_to_discord?style=social) *(Highlights)* - Share notes and articles by sending Readwise data to Discord.
 
 ### EPUB & Word
 
-- [readwise-epub](https://github.com/GeorgeHahn/readwise-epub) *(Reader)* - Create EPUBs from your Readwise Reader inbox.
-- [Kindle-highlight-to-Word-document-script](https://github.com/AEchRod/Kindle-highlight-to-Word-document-script) *(Highlights)* - Create a Word document from your highlights.
+- [readwise-epub](https://github.com/GeorgeHahn/readwise-epub) ![Stars](https://img.shields.io/github/stars/GeorgeHahn/readwise-epub?style=social) *(Reader)* - Create EPUBs from your Readwise Reader inbox.
+- [Kindle-highlight-to-Word-document-script](https://github.com/AEchRod/Kindle-highlight-to-Word-document-script) ![Stars](https://img.shields.io/github/stars/AEchRod/Kindle-highlight-to-Word-document-script?style=social) *(Highlights)* - Create a Word document from your highlights.
 
 ### Local Markdown files
 
-- [ReadwiseSync](https://github.com/heshanpadmasiri/ReadwiseSync) *(Highlights)* - Sync Readwise highlights to local files.
-- [readwise2directory](https://github.com/nicrivard/readwise2directory) *(Highlights)* - Update and store highlights locally (in markdown). ([demo](https://github.com/nicrivard/readwise2directory/blob/master/Assets/readwise-PUT-demo.mp4))
+- [ReadwiseSync](https://github.com/heshanpadmasiri/ReadwiseSync) ![Stars](https://img.shields.io/github/stars/heshanpadmasiri/ReadwiseSync?style=social) *(Highlights)* - Sync Readwise highlights to local files.
+- [readwise2directory](https://github.com/nicrivard/readwise2directory) ![Stars](https://img.shields.io/github/stars/nicrivard/readwise2directory?style=social) *(Highlights)* - Update and store highlights locally (in markdown). ([demo](https://github.com/nicrivard/readwise2directory/blob/master/Assets/readwise-PUT-demo.mp4))
 
 ### Logseq
 
-- [logseq-readwise-plugin](https://github.com/hkgnp/logseq-readwise-plugin) *(Highlights)* - Pull Readwise highlights into Logseq.
+- [logseq-readwise-plugin](https://github.com/hkgnp/logseq-readwise-plugin) ![Stars](https://img.shields.io/github/stars/hkgnp/logseq-readwise-plugin?style=social) *(Highlights)* - Pull Readwise highlights into Logseq.
 
 ### Mem
 
-- [mem-readwise-sync](https://github.com/riclib/mem-readwise-sync) *(Highlights)* - Sync books, articles, and highlights to Mem.ai.
+- [mem-readwise-sync](https://github.com/riclib/mem-readwise-sync) ![Stars](https://img.shields.io/github/stars/riclib/mem-readwise-sync?style=social) *(Highlights)* - Sync books, articles, and highlights to Mem.ai.
 
 ### Obsidian
 
-- [obsidian-readwise-inbox](https://github.com/TfTHacker/obsidian-readwise-inbox) *(Highlights)* - An inbox for processing Readwise highlights in Obsidian.
-- [obsidian-readwise](https://github.com/renehernandez/obsidian-readwise) *(Highlights)* - Sync Readwise highlights into your Obsidian vault.
+- [obsidian-readwise-inbox](https://github.com/TfTHacker/obsidian-readwise-inbox) ![Stars](https://img.shields.io/github/stars/TfTHacker/obsidian-readwise-inbox?style=social) *(Highlights)* - An inbox for processing Readwise highlights in Obsidian.
+- [obsidian-readwise](https://github.com/renehernandez/obsidian-readwise) ![Stars](https://img.shields.io/github/stars/renehernandez/obsidian-readwise?style=social) *(Highlights)* - Sync Readwise highlights into your Obsidian vault.
 
 ### Pinboard
 
-- [reader2pinboard](https://github.com/moefuerst/reader2pinboard) *(Reader)* - Import articles saved in Readwise Reader to Pinboard.
-- [reader_to_pinboard](https://github.com/basepi/reader_to_pinboard) *(Reader)* - A script for sending archived Readwise Reader items to Pinboard.
+- [reader2pinboard](https://github.com/moefuerst/reader2pinboard) ![Stars](https://img.shields.io/github/stars/moefuerst/reader2pinboard?style=social) *(Reader)* - Import articles saved in Readwise Reader to Pinboard.
+- [reader_to_pinboard](https://github.com/basepi/reader_to_pinboard) ![Stars](https://img.shields.io/github/stars/basepi/reader_to_pinboard?style=social) *(Reader)* - A script for sending archived Readwise Reader items to Pinboard.
 
 ### RemNote
 
-- [remnote-readwise](https://github.com/bjsi/remnote-readwise) *(Highlights)* - Sync Readwise highlights into RemNote.
+- [remnote-readwise](https://github.com/bjsi/remnote-readwise) ![Stars](https://img.shields.io/github/stars/bjsi/remnote-readwise?style=social) *(Highlights)* - Sync Readwise highlights into RemNote.
 
 ### Roam
 
-- [Readwise2Roam](https://github.com/jammastergirish/Readwise2Roam) *(Highlights)* - Migrate Readwise highlights to Roam Research.
-- [readwise-template](https://github.com/natterstefan/readwise-template) *(Highlights)* - A Readwise export template for Roam (or other tools for thought).
+- [Readwise2Roam](https://github.com/jammastergirish/Readwise2Roam) ![Stars](https://img.shields.io/github/stars/jammastergirish/Readwise2Roam?style=social) *(Highlights)* - Migrate Readwise highlights to Roam Research.
+- [readwise-template](https://github.com/natterstefan/readwise-template) ![Stars](https://img.shields.io/github/stars/natterstefan/readwise-template?style=social) *(Highlights)* - A Readwise export template for Roam (or other tools for thought).
 
 ### Supernote
 
-- [Readwise Supernote Digest](https://github.com/philips/readwise-supernote-digest#readwise-supernote-digest) *(Highlights)* - A Supernote plugin to integrate Readwise into the epaper tablet's note taking application.
+- [Readwise Supernote Digest](https://github.com/philips/readwise-supernote-digest) ![Stars](https://img.shields.io/github/stars/philips/readwise-supernote-digest?style=social) *(Highlights)* - A Supernote plugin to integrate Readwise into the epaper tablet's note taking application.
 
 ### Tana
 
-- [tana-readwise-exporter](https://github.com/ashrithr/tana-readwise-exporter) *(Highlights)* - A CLI to export highlights to Tana.io.
+- [tana-readwise-exporter](https://github.com/ashrithr/tana-readwise-exporter) ![Stars](https://img.shields.io/github/stars/ashrithr/tana-readwise-exporter?style=social) *(Highlights)* - A CLI to export highlights to Tana.io.
 
 ### Ulysses
 
-- [readwise-ulysses](https://github.com/terror/readwise-ulysses) *(Highlights)* - Sync highlights from Readwise to Ulysses.
+- [readwise-ulysses](https://github.com/terror/readwise-ulysses) ![Stars](https://img.shields.io/github/stars/terror/readwise-ulysses?style=social) *(Highlights)* - Sync highlights from Readwise to Ulysses.
 
 ### Workflowy
 
-- [readwise-workflowy-integration](https://github.com/zackdn/readwise-workflowy-integration) *(Highlights)* - Import Readwise notes directly into Workflowy. ([demo](https://github.com/user-attachments/assets/b325323e-0e2c-4efe-b46f-a831f1d7d6c3))
+- [readwise-workflowy-integration](https://github.com/zackdn/readwise-workflowy-integration) ![Stars](https://img.shields.io/github/stars/zackdn/readwise-workflowy-integration?style=social) *(Highlights)* - Import Readwise notes directly into Workflowy. ([demo](https://github.com/user-attachments/assets/b325323e-0e2c-4efe-b46f-a831f1d7d6c3))
 
 ## Backups
 
@@ -239,7 +239,7 @@ Keep a separate archival copy of your Readwise data.
 
 ### AWS S3
 
-- [readwise-s3](https://github.com/fedragon/readwise-s3) *(Highlights)* - Backup Readwise.io content to AWS S3.
+- [readwise-s3](https://github.com/fedragon/readwise-s3) ![Stars](https://img.shields.io/github/stars/fedragon/readwise-s3?style=social) *(Highlights)* - Backup Readwise.io content to AWS S3.
 
 ## Reading & highlights
 
@@ -247,18 +247,18 @@ Read, manage your library, and revisit highlights.
 
 ### KOReader
 
-- [readwisereader](https://github.com/tomtom800/readwisereader) *(Highlights + Reader)* **Archived** - A plugin to sync documents to KOReader.
+- [readwisereader](https://github.com/tomtom800/readwisereader) ![Stars](https://img.shields.io/github/stars/tomtom800/readwisereader?style=social) *(Highlights + Reader)* **Archived** - A plugin to sync documents to KOReader.
 
 ### Reader apps & customization
 
-- [enhanced-readwise-reader](https://github.com/sodastereo/enhanced-readwise-reader) *(Reader)* - An enhanced version of the Readwise Reader UI for the Arc browser Boost. ([demo](https://user-images.githubusercontent.com/65195487/209231931-0c985583-0a87-42e0-925a-b9fde5e4c2e0.png))
-- [readwise-lite](https://github.com/rockiedo/readwise-lite) *(Highlights)* - A cross-platform Readwise Highlights client built with Flutter.
-- [readwise-reader-desktop](https://github.com/ondrejfuhrer/readwise-reader-desktop) *(Reader)* - A simple Electron app for the Readwise Reader web application.
+- [enhanced-readwise-reader](https://github.com/sodastereo/enhanced-readwise-reader) ![Stars](https://img.shields.io/github/stars/sodastereo/enhanced-readwise-reader?style=social) *(Reader)* - An enhanced version of the Readwise Reader UI for the Arc browser Boost. ([demo](https://user-images.githubusercontent.com/65195487/209231931-0c985583-0a87-42e0-925a-b9fde5e4c2e0.png))
+- [readwise-lite](https://github.com/rockiedo/readwise-lite) ![Stars](https://img.shields.io/github/stars/rockiedo/readwise-lite?style=social) *(Highlights)* - A cross-platform Readwise Highlights client built with Flutter.
+- [readwise-reader-desktop](https://github.com/ondrejfuhrer/readwise-reader-desktop) ![Stars](https://img.shields.io/github/stars/ondrejfuhrer/readwise-reader-desktop?style=social) *(Reader)* - A simple Electron app for the Readwise Reader web application.
 
 ### Reader library management
 
-- [readwise-reader-management](https://github.com/LZong-tw/readwise-reader-management) *(Reader)* - A CLI-based tool to manage documents in Readwise, currently focused on bulk duplicate deletions.
-- [readwise-reader-filter](https://github.com/volker-fr/readwise-reader-filter) *(Reader)* - A CLI tool to filter and manage Readwise Reader feed entries by configurable rules.
+- [readwise-reader-management](https://github.com/LZong-tw/readwise-reader-management) ![Stars](https://img.shields.io/github/stars/LZong-tw/readwise-reader-management?style=social) *(Reader)* - A CLI-based tool to manage documents in Readwise, currently focused on bulk duplicate deletions.
+- [readwise-reader-filter](https://github.com/volker-fr/readwise-reader-filter) ![Stars](https://img.shields.io/github/stars/volker-fr/readwise-reader-filter?style=social) *(Reader)* - A CLI tool to filter and manage Readwise Reader feed entries by configurable rules.
 
 ### Reading habits
 
@@ -267,8 +267,8 @@ Read, manage your library, and revisit highlights.
 
 ### Revisit highlights
 
-- [readwise-feed](https://github.com/jckw/readwise-feed) *(Highlights)* - A passive social media feed of user's reading activity.
-- [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) *(Highlights)* - A Next.js app that generates quotes from Readwise highlights.
+- [readwise-feed](https://github.com/jckw/readwise-feed) ![Stars](https://img.shields.io/github/stars/jckw/readwise-feed?style=social) *(Highlights)* - A passive social media feed of user's reading activity.
+- [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) ![Stars](https://img.shields.io/github/stars/TedisAgolli/readwise-random-quote?style=social) *(Highlights)* - A Next.js app that generates quotes from Readwise highlights.
 - [Taco Digest](https://tacodigest.com/readwise-to-email) *(Highlights)* - A personal email digest that shows your Readwise Daily Review alongside your newsletters, RSS feeds and other sources.
 
 ## Automation & sharing
@@ -277,7 +277,7 @@ Use launchers, shortcuts, and browser tools to work with your library.
 
 ### Alfred
 
-- [alfred-readwise](https://github.com/giovannicoppola/alfred-readwise) *(Highlights)* - An Alfred Workflow for your Readwise account. ([demo](https://github.com/giovannicoppola/alfred-readwise/blob/main/images/alfred-readwise.gif))
+- [alfred-readwise](https://github.com/giovannicoppola/alfred-readwise) ![Stars](https://img.shields.io/github/stars/giovannicoppola/alfred-readwise?style=social) *(Highlights)* - An Alfred Workflow for your Readwise account. ([demo](https://github.com/giovannicoppola/alfred-readwise/blob/main/images/alfred-readwise.gif))
 
 ### Browser capture & actions
 
@@ -285,7 +285,7 @@ Use launchers, shortcuts, and browser tools to work with your library.
 
 ### LaunchBar
 
-- [Reade](https://github.com/quinncomendant/Reade.lbaction) *(Highlights + Reader)* - LaunchBar action to interact with the Readwise and Reader APIs. ([demo](https://github.com/quinncomendant/Reade.lbaction/blob/main/docs/demo.gif))
+- [Reade](https://github.com/quinncomendant/Reade.lbaction) ![Stars](https://img.shields.io/github/stars/quinncomendant/Reade.lbaction?style=social) *(Highlights + Reader)* - LaunchBar action to interact with the Readwise and Reader APIs. ([demo](https://github.com/quinncomendant/Reade.lbaction/blob/main/docs/demo.gif))
 
 ### Raycast
 
@@ -308,34 +308,34 @@ Chat with highlights, use AI assistants, and connect agents through skills and M
 
 ### Agent skills
 
-- [readwise-skills](https://github.com/readwiseio/readwise-skills) *(Highlights + Reader)* - The official agent skills from Readwise.
-- [readwise-skill](https://github.com/ryanlyn/readwise-skill) *(Highlights + Reader)* - A collection of agent skills and a CLI for Readwise Highlights and Reader.
+- [readwise-skills](https://github.com/readwiseio/readwise-skills) ![Stars](https://img.shields.io/github/stars/readwiseio/readwise-skills?style=social) *(Highlights + Reader)* - The official agent skills from Readwise.
+- [readwise-skill](https://github.com/ryanlyn/readwise-skill) ![Stars](https://img.shields.io/github/stars/ryanlyn/readwise-skill?style=social) *(Highlights + Reader)* - A collection of agent skills and a CLI for Readwise Highlights and Reader.
 
 ### Chat & search
 
-- [quoordinates](https://github.com/bramses/quoordinates) *(Highlights)* - A tool to visualize Kindle Highlights from Readwise using OpenAI Embeddings.
-- [readwise-chat](https://github.com/acmeyer/readwise-chat) *(Highlights)* - A chatbot that pulls highlights from your Readwise account, using the ChatGPT API.
-- [readwise-highlights-chat](https://github.com/intellectronica/readwise-highlights-chat/tree/main) *(Highlights)* - Chat over highlights with OpenAI, LangChain, and Chroma.
-- [readspace](https://github.com/maxprogram/readspace) *(Highlights)* - A semantic search tool for your Readwise highlights. ([demo](https://github.com/maxprogram/readspace/blob/master/public/images/sample.gif))
+- [quoordinates](https://github.com/bramses/quoordinates) ![Stars](https://img.shields.io/github/stars/bramses/quoordinates?style=social) *(Highlights)* - A tool to visualize Kindle Highlights from Readwise using OpenAI Embeddings.
+- [readwise-chat](https://github.com/acmeyer/readwise-chat) ![Stars](https://img.shields.io/github/stars/acmeyer/readwise-chat?style=social) *(Highlights)* - A chatbot that pulls highlights from your Readwise account, using the ChatGPT API.
+- [readwise-highlights-chat](https://github.com/intellectronica/readwise-highlights-chat) ![Stars](https://img.shields.io/github/stars/intellectronica/readwise-highlights-chat?style=social) *(Highlights)* - Chat over highlights with OpenAI, LangChain, and Chroma.
+- [readspace](https://github.com/maxprogram/readspace) ![Stars](https://img.shields.io/github/stars/maxprogram/readspace?style=social) *(Highlights)* - A semantic search tool for your Readwise highlights. ([demo](https://github.com/maxprogram/readspace/blob/master/public/images/sample.gif))
 
 ### Command-line assistants
 
-- [readwise](https://github.com/thoreinstein/readwise) *(Reader)* - A Gemini CLI extension for working with your Reader highlights.
+- [readwise](https://github.com/thoreinstein/readwise) ![Stars](https://img.shields.io/github/stars/thoreinstein/readwise?style=social) *(Reader)* - A Gemini CLI extension for working with your Reader highlights.
 
 ### Ghostreader prompts
 
-- [(Unofficial) - Ghostreader Prompts](https://github.com/Scarvy/ghostreader-prompts) *(Reader)* - A collection of user-created prompts for Readwise Reader's "Copilot of Reading" feature Ghostreader.
+- [(Unofficial) - Ghostreader Prompts](https://github.com/Scarvy/ghostreader-prompts) ![Stars](https://img.shields.io/github/stars/Scarvy/ghostreader-prompts?style=social) *(Reader)* - A collection of user-created prompts for Readwise Reader's "Copilot of Reading" feature Ghostreader.
 
 ### Highlight tagging
 
-- [readwise-gpt-tagger](https://github.com/duartemartins/readwise-gpt-tagger) *(Highlights)* - Export all highlights to CSV, tag them using GPT, and update them on Readwise.
+- [readwise-gpt-tagger](https://github.com/duartemartins/readwise-gpt-tagger) ![Stars](https://img.shields.io/github/stars/duartemartins/readwise-gpt-tagger?style=social) *(Highlights)* - Export all highlights to CSV, tag them using GPT, and update them on Readwise.
 
 ### MCP servers
 
-- [readwise-mcp](https://github.com/readwiseio/readwise-mcp) *(Highlights + Reader)* **Archived** - The original official MCP server, replaced by the hosted Readwise MCP.
-- [readwise-mcp-enhanced](https://github.com/arnaldo-delisio/readwise-mcp-enhanced) *(Highlights + Reader)* - An MCP server for Highlights and Reader with text processing and context optimization.
+- [readwise-mcp](https://github.com/readwiseio/readwise-mcp) ![Stars](https://img.shields.io/github/stars/readwiseio/readwise-mcp?style=social) *(Highlights + Reader)* **Archived** - The original official MCP server, replaced by the hosted Readwise MCP.
+- [readwise-mcp-enhanced](https://github.com/arnaldo-delisio/readwise-mcp-enhanced) ![Stars](https://img.shields.io/github/stars/arnaldo-delisio/readwise-mcp-enhanced?style=social) *(Highlights + Reader)* - An MCP server for Highlights and Reader with text processing and context optimization.
 - [Readwise MCP](https://readwise.io/mcp) *(Highlights + Reader)* - The official hosted MCP server.
-- [readwise-mcp-http-server](https://github.com/CaseyRo/readwise-mcp-http-server) *(Highlights)* - A Node.js HTTP server that provides proper MCP over HTTP.
+- [readwise-mcp-http-server](https://github.com/CaseyRo/readwise-mcp-http-server) ![Stars](https://img.shields.io/github/stars/CaseyRo/readwise-mcp-http-server?style=social) *(Highlights)* - A Node.js HTTP server that provides proper MCP over HTTP.
 
 ## Developer tools
 
@@ -349,36 +349,36 @@ Build your own integrations with API documentation, client libraries, and comman
 
 ### API collections
 
-- [readwise-postman](https://github.com/herczogzoltan/readwise-postman) *(Highlights)* - A Postman collection for Readwise API endpoints.
-- [readwise-bruno](https://github.com/Scarvy/readwise-bruno) *(Highlights + Reader)* - A Bruno collection for Readwise and Reader API endpoints. ([demo](https://github.com/Scarvy/readwise-bruno/blob/main/images/Readwise%20API%20Bruno%20IDE.gif))
+- [readwise-postman](https://github.com/herczogzoltan/readwise-postman) ![Stars](https://img.shields.io/github/stars/herczogzoltan/readwise-postman?style=social) *(Highlights)* - A Postman collection for Readwise API endpoints.
+- [readwise-bruno](https://github.com/Scarvy/readwise-bruno) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-bruno?style=social) *(Highlights + Reader)* - A Bruno collection for Readwise and Reader API endpoints. ([demo](https://github.com/Scarvy/readwise-bruno/blob/main/images/Readwise%20API%20Bruno%20IDE.gif))
 
 ### Command-line tools
 
-- [readwise-cli](https://github.com/readwiseio/readwise-cli) *(Highlights + Reader)* - The official Readwise CLI.
-- [readwise-reader-cli](https://github.com/Scarvy/readwise-reader-cli) *(Reader)* - A Python-based CLI for Readwise Reader. ([demo](https://github.com/Scarvy/readwise-reader-cli/blob/main/images/reader-terminal.png))
-- [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) *(Reader)* - A TypeScript CLI for the Reader API.
-- [readwise-rs](https://github.com/prasincs/readwise-rs) *(Highlights)* - A Rust CLI for Readwise Highlights.
+- [readwise-cli](https://github.com/readwiseio/readwise-cli) ![Stars](https://img.shields.io/github/stars/readwiseio/readwise-cli?style=social) *(Highlights + Reader)* - The official Readwise CLI.
+- [readwise-reader-cli](https://github.com/Scarvy/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-cli?style=social) *(Reader)* - A Python-based CLI for Readwise Reader. ([demo](https://github.com/Scarvy/readwise-reader-cli/blob/main/images/reader-terminal.png))
+- [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/lis186/readwise-reader-cli?style=social) *(Reader)* - A TypeScript CLI for the Reader API.
+- [readwise-rs](https://github.com/prasincs/readwise-rs) ![Stars](https://img.shields.io/github/stars/prasincs/readwise-rs?style=social) *(Highlights)* - A Rust CLI for Readwise Highlights.
 
 ### Python libraries
 
-- [pyreadwise](https://github.com/rwxd/pyreadwise) *(Highlights)* **Archived** - A Python module for using the Readwise API.
-- [readwise-api](https://github.com/floscha/readwise-api) *(Reader)* - An unofficial Python client for the Readwise Reader API.
+- [pyreadwise](https://github.com/rwxd/pyreadwise) ![Stars](https://img.shields.io/github/stars/rwxd/pyreadwise?style=social) *(Highlights)* **Archived** - A Python module for using the Readwise API.
+- [readwise-api](https://github.com/floscha/readwise-api) ![Stars](https://img.shields.io/github/stars/floscha/readwise-api?style=social) *(Reader)* - An unofficial Python client for the Readwise Reader API.
 
 ### Go libraries
 
-- [readwise-go](https://github.com/ethanholz/readwise-go) *(Highlights)* - A wrapper around Readwise API.
+- [readwise-go](https://github.com/ethanholz/readwise-go) ![Stars](https://img.shields.io/github/stars/ethanholz/readwise-go?style=social) *(Highlights)* - A wrapper around Readwise API.
 
 ### Ruby libraries
 
-- [readwise-ruby](https://github.com/joshbeckman/readwise-ruby) *(Highlights)* - A minimal Readwise API client and highlight parsing library.
+- [readwise-ruby](https://github.com/joshbeckman/readwise-ruby) ![Stars](https://img.shields.io/github/stars/joshbeckman/readwise-ruby?style=social) *(Highlights)* - A minimal Readwise API client and highlight parsing library.
 
 ### JavaScript & TypeScript libraries
 
-- [readwise-reader-api](https://github.com/Scarvy/readwise-reader-api) *(Reader)* - An unofficial JS/TS client for the Readwise Reader API.
+- [readwise-reader-api](https://github.com/Scarvy/readwise-reader-api) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-api?style=social) *(Reader)* - An unofficial JS/TS client for the Readwise Reader API.
 
 ### Rust libraries
 
-- [readwise](https://github.com/terror/readwise) *(Highlights)* - A Rust wrapper for the Readwise API.
+- [readwise](https://github.com/terror/readwise) ![Stars](https://img.shields.io/github/stars/terror/readwise?style=social) *(Highlights)* - A Rust wrapper for the Readwise API.
 
 ## Guides & community
 
