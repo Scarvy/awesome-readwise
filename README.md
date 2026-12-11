@@ -96,6 +96,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 - [miniflux-to-reader](https://github.com/th1nkful/miniflux-to-reader) ![Stars](https://img.shields.io/github/stars/th1nkful/miniflux-to-reader?style=social) *(Reader)* **Archived** - Export Miniflux articles to Readwise Reader.
 - [Readform](https://github.com/fr0der1c/Readform) ![Stars](https://img.shields.io/github/stars/fr0der1c/Readform?style=social) *(Reader)* - Send full articles from paywalled news websites to Reader feed. ([demo](https://github.com/fr0der1c/Readform/blob/master/screenshot.png))
+- [Author Watch](https://x.ai/bot/yMhfkV7jN2VbgL5HUJqYi) *(Reader)* - Grok Bot template that watches the authors you choose for new articles and can save them to Reader.
 
 ### Obsidian
 
