@@ -231,7 +231,7 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### VoxCarrel
 
-- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) *(Highlights)* - A Mac library manager for audiobooks, ebooks, and comics that imports Readwise highlights and attaches them to the matching books.
+- [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) ![Stars](https://img.shields.io/github/stars/gemglobalventures/voxcarrel?style=social) *(Highlights)* - A Mac library manager for audiobooks, ebooks, and comics that imports Readwise highlights and attaches them to the matching books.
 
 ### Workflowy
 
