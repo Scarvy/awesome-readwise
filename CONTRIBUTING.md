@@ -7,11 +7,11 @@ Thanks for helping keep Awesome Readwise useful. Additions, fixes, and removals 
 Open a pull request that adds one line to the right section of `README.md`:
 
 ```markdown
-- [name](link) *(Readwise)* - What it does, in one short sentence.
+- [name](link) *(Highlights)* - What it does, in one short sentence.
 ```
 
 - **Pick the closest section.** Sections are grouped by what the project does (Imports, Exports, Reading & highlights, and so on), then by the app it works with. If nothing fits, add a new `###` heading in the right place and a matching line under Contents.
-- **Say which product it works with** by putting `*(Readwise)*`, `*(Reader)*`, or `*(Readwise + Reader)*` right after the link. Leave it off for resources that cover all of Readwise, such as the official blog.
+- **Say which app it works with** by putting `*(Highlights)*`, `*(Reader)*`, `*(Books)*`, or `*(Highlights + Reader)*` right after the link. Leave it off for resources that cover all of Readwise, such as the official docs.
 - **Write a plain description.** Start with a capital letter, end with a period, and don't repeat the project's name. "Syncs Kobo annotations to Readwise." works; "kobo-sync is an awesome tool that…" doesn't.
 - **List new entries at the end of their section.**
 
@@ -19,7 +19,7 @@ Open a pull request that adds one line to the right section of `README.md`:
 
 Projects should:
 
-- be public and work with Readwise or Reader today;
+- be public and work with Readwise Highlights, Reader, or Books today;
 - link to their own repository or website;
 - explain what they do and how to install or use them.
 
