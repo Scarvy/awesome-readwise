@@ -1,10 +1,10 @@
-#!/usr/bin/env python3
 """Add a live GitHub star badge after every README entry that links to a repository.
 
 Only links to a repository's root (https://github.com/OWNER/REPO) get a badge.
 Links into a subfolder, such as one extension inside a monorepo, are skipped,
 because the badge would show the whole monorepo's stars.
 """
+
 import re
 from pathlib import Path
 

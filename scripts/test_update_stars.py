@@ -10,7 +10,10 @@ class AddBadgesTest(unittest.TestCase):
         text = "- [tool](https://github.com/owner/tool) *(Reader)* - Does things."
         self.assertEqual(
             add_badges(text),
-            (f"- [tool](https://github.com/owner/tool) {BADGE} *(Reader)* - Does things.", 1),
+            (
+                f"- [tool](https://github.com/owner/tool) {BADGE} *(Reader)* - Does things.",
+                1,
+            ),
         )
 
     def test_leaves_existing_badge_alone(self):
@@ -22,7 +25,9 @@ class AddBadgesTest(unittest.TestCase):
         self.assertEqual(add_badges(text), (text, 0))
 
     def test_allows_dots_in_repo_names(self):
-        _, added = add_badges("- [lb](https://github.com/owner/Reade.lbaction) - Action.")
+        _, added = add_badges(
+            "- [lb](https://github.com/owner/Reade.lbaction) - Action."
+        )
         self.assertEqual(added, 1)
 
 
