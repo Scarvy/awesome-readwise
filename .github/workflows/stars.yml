@@ -15,7 +15,7 @@ jobs:
   update-stars:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Add missing star badges
         run: python3 scripts/update_stars.py
       - name: Commit changes
