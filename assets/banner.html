@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+  Source for assets/banner.png and assets/social-preview.png. Render on macOS with:
+
+    chrome="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+    "$chrome" --headless=new --hide-scrollbars --force-device-scale-factor=2 --window-size=1280,440 \
+      --screenshot=assets/banner.png "file://$PWD/assets/banner.html"
+
+  For the social preview, set body to 1280px by 640px and render at scale 1 with --window-size=1280,640.
+  The sunglasses are the Awesome logo from github.com/sindresorhus/awesome (CC0).
+-->
+<html><head><meta charset="utf-8"><style>
+  html,body{margin:0}
+  body{width:1280px;height:440px;overflow:hidden;background:#fbf9f3;
+       font-family:"Iowan Old Style","Charter","Georgia",serif;color:#4a4744;position:relative}
+  .page{position:absolute;inset:18px;border-radius:28px;
+        background:radial-gradient(ellipse 70% 90% at 78% 40%, #fae0cc 0%, #fce8d4 38%, rgba(251,243,232,0) 75%),
+                   linear-gradient(120deg,#fbf3e8 0%,#fbf9f3 60%);}
+  .wrap{position:absolute;left:96px;top:50%;transform:translateY(-50%);max-width:640px}
+  .kicker{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:17px;letter-spacing:.22em;
+          text-transform:uppercase;color:#022f2e;margin-bottom:18px;font-weight:600}
+  h1{font-size:92px;line-height:1;margin:0;font-weight:700;letter-spacing:-.02em}
+  .hl{position:relative;white-space:nowrap}
+  .hl::before{content:"";position:absolute;left:-10px;right:-12px;bottom:12px;height:32%;
+              background:#f9e685;border-radius:4px 10px 6px 12px;transform:rotate(-1.2deg);z-index:-1}
+  h1 span{position:relative;z-index:1}
+  p{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:25px;line-height:1.4;margin:26px 0 0;color:#67625d;max-width:600px}
+  .notes{position:absolute;right:110px;top:50%;transform:translateY(-44%) rotate(2deg);width:390px;
+         background:#fffefb;border-radius:18px;padding:34px 34px 30px;
+         box-shadow:0 1px 0 rgba(0,0,0,.04),0 18px 40px rgba(150,100,60,.16)}
+  .line{height:13px;border-radius:7px;background:#ebe7df;margin:0 0 17px}
+  .line.h{background:#f9e685}
+  .line.b{background:#cbddf2}
+  .line.p{background:#f9c7c5}
+  .tag{display:inline-block;font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-size:14px;
+       font-weight:600;color:#67625d;background:#f4efe6;border-radius:999px;padding:6px 12px;margin:8px 6px 0 0}
+  .shades{position:absolute;width:230px;right:-62px;top:-38px;transform:rotate(14deg);
+          filter:drop-shadow(0 10px 14px rgba(120,30,70,.22))}
+  h1 em{font-style:italic;font-weight:600}
+  .line.a{background:#face9a}
+</style></head>
+<body><div class="page"></div>
+<div class="wrap">
+  <div class="kicker">A curated list</div>
+  <h1><span><em>Awesome</em></span><br><span class="hl"><span>Readwise</span></span></h1>
+  <p>Apps, plugins, and integrations for<br>Readwise Highlights, Reader, and Books.</p>
+</div>
+<div class="notes">
+  <div class="line" style="width:92%"></div>
+  <div class="line h" style="width:100%"></div>
+  <div class="line h" style="width:74%"></div>
+  <div class="line" style="width:86%"></div>
+  <div class="line" style="width:95%"></div>
+  <div class="line b" style="width:68%"></div>
+  <div class="line a" style="width:88%"></div>
+  <div class="line p" style="width:58%"></div>
+  <span class="tag">Imports</span><span class="tag">Exports</span><span class="tag">AI</span><span class="tag">API</span>
+  <svg class="shades" viewBox="28 -48 588 307" xmlns="http://www.w3.org/2000/svg"><path fill="#FC60A8" d="M614.2 91l-150-137.6-21.1 23L568.1 91H75.4l125-114.7-21.1-23L29.3 91h-.1v90.7c0 41 39.5 74.4 88 74.4h92.5c48.5 0 88-33.4 88-74.4v-59.6h48v59.6c0 41 39.5 74.4 88 74.4h92.5c48.5 0 88-33.4 88-74.4V91z"/></svg>
+</div>
+</body></html>

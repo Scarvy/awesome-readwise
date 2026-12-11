@@ -13,6 +13,7 @@ Open a pull request that adds one line to the right section of `README.md`:
 - **Pick the closest section.** Sections are grouped by what the project does (Imports, Exports, Reading & highlights, and so on), then by the app it works with. If nothing fits, add a new `###` heading in the right place and a matching line under Contents.
 - **Say which app it works with** by putting `*(Highlights)*`, `*(Reader)*`, `*(Books)*`, or `*(Highlights + Reader)*` right after the link. Leave it off for resources that cover all of Readwise, such as the official docs.
 - **Write a plain description.** Start with a capital letter, end with a period, and don't repeat the project's name. "Syncs Kobo annotations to Readwise." works; "kobo-sync is an awesome tool that…" doesn't.
+- **Add a demo if you have one.** If the project's README has a GIF, video, or screenshot of it working, add ` ([demo](link))` after the description.
 - **List new entries at the end of their section.**
 
 ## What belongs here
