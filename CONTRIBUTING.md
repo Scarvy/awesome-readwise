@@ -33,11 +33,20 @@ Projects should:
 
 ## Checks
 
-Before opening a pull request, you can check formatting such as link style, capitalization, and duplicate links with [awesome-lint](https://github.com/sindresorhus/awesome-lint):
+Every pull request runs [awesome-lint](https://github.com/sindresorhus/awesome-lint), which checks formatting such as link style, capitalization, and duplicate links. To run it yourself:
 
 ```sh
 npx awesome-lint
 ```
+
+It also runs [typos](https://github.com/crate-ci/typos) to catch common misspellings. To run it yourself, and to fix what it finds:
+
+```sh
+uvx typos
+uvx typos --write-changes
+```
+
+If typos flags a project name that is spelled correctly, add it under `[default.extend-words]` in `typos.toml`.
 
 After a change to `README.md` is merged into `main`, the Stars workflow runs `scripts/update_stars.py` to add any missing star badges and commits the result. To run it yourself:
 

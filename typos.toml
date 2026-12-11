@@ -1,0 +1,3 @@
+# Spell check settings for typos (https://github.com/crate-ci/typos).
+# Add correctly spelled words that typos flags, mapped to themselves, e.g. `kobwise = "kobwise"`.
+[default.extend-words]
