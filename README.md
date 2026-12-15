@@ -351,6 +351,7 @@ Build your own integrations with API documentation, client libraries, and comman
 - [Readwise Highlights](https://readwise.io/api_deets) *(Highlights)* - API for reading and creating highlights.
 - [Readwise Reader](https://readwise.io/reader_api) *(Reader)* - API for saving, listing, and updating documents in Reader.
 - [Readwise Books](https://readwise.io/books_api) *(Books)* - Experimental API for your library, reading sessions, lists, uploads, and stats.
+- [readwise-openapi](https://github.com/Scarvy/readwise-openapi) - An unofficial OpenAPI spec for generating API clients, types, and docs in any language.
 
 ### API collections
 
@@ -379,7 +380,8 @@ Build your own integrations with API documentation, client libraries, and comman
 
 ### JavaScript & TypeScript libraries
 
-- [readwise-reader-api](https://github.com/Scarvy/readwise-reader-api) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-api?style=social) *(Reader)* - An unofficial JS/TS client for the Readwise Reader API.
+- [readwise-reader-api](https://github.com/Scarvy/readwise-reader-api) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-api?style=social) *(Reader)* **Archived** - An unofficial JS/TS client for the Readwise Reader API.
+- [readwise-sdk](https://github.com/Scarvy/readwise-sdk-typescript) - An unofficial TypeScript and JavaScript SDK with typed responses, pagination, and automatic retries.
 
 ### Rust libraries
 
