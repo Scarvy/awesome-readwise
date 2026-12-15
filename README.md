@@ -361,7 +361,7 @@ Build your own integrations with API documentation, client libraries, and comman
 ### Command-line tools
 
 - [readwise-cli](https://github.com/readwiseio/readwise-cli) ![Stars](https://img.shields.io/github/stars/readwiseio/readwise-cli?style=social) *(Highlights + Reader)* - The official Readwise CLI.
-- [readwise-reader-cli](https://github.com/Scarvy/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-cli?style=social) *(Reader)* - A Python-based CLI for Readwise Reader. ([demo](https://github.com/Scarvy/readwise-reader-cli/blob/main/images/reader-terminal.png))
+- [readwise-reader-cli](https://github.com/Scarvy/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-cli?style=social) *(Reader)* **Archived** - A Python-based CLI for Readwise Reader. ([demo](https://github.com/Scarvy/readwise-reader-cli/blob/main/images/reader-terminal.png))
 - [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/lis186/readwise-reader-cli?style=social) *(Reader)* - A TypeScript CLI for the Reader API.
 - [readwise-rs](https://github.com/prasincs/readwise-rs) ![Stars](https://img.shields.io/github/stars/prasincs/readwise-rs?style=social) *(Highlights)* - A Rust CLI for Readwise Highlights.
 
