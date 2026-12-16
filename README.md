@@ -365,6 +365,10 @@ Build your own integrations with API documentation, client libraries, and comman
 - [readwise-reader-cli](https://github.com/lis186/readwise-reader-cli) ![Stars](https://img.shields.io/github/stars/lis186/readwise-reader-cli?style=social) *(Reader)* - A TypeScript CLI for the Reader API.
 - [readwise-rs](https://github.com/prasincs/readwise-rs) ![Stars](https://img.shields.io/github/stars/prasincs/readwise-rs?style=social) *(Highlights)* - A Rust CLI for Readwise Highlights.
 
+### Multi-language SDKs
+
+- [readwise-sdk](https://github.com/Scarvy/readwise-sdk) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-sdk?style=social) - An unofficial SDK for Highlights, Reader, and Books in multiple languages, including TypeScript, JavaScript, and Swift.
+
 ### Python libraries
 
 - [pyreadwise](https://github.com/rwxd/pyreadwise) ![Stars](https://img.shields.io/github/stars/rwxd/pyreadwise?style=social) *(Highlights)* **Archived** - A Python module for using the Readwise API.
@@ -381,7 +385,6 @@ Build your own integrations with API documentation, client libraries, and comman
 ### JavaScript & TypeScript libraries
 
 - [readwise-reader-api](https://github.com/Scarvy/readwise-reader-api) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-reader-api?style=social) *(Reader)* **Archived** - An unofficial JS/TS client for the Readwise Reader API.
-- [readwise-sdk](https://github.com/Scarvy/readwise-sdk-typescript) ![Stars](https://img.shields.io/github/stars/Scarvy/readwise-sdk-typescript?style=social) - An unofficial TypeScript and JavaScript SDK with typed responses, pagination, and automatic retries.
 
 ### Rust libraries
 
