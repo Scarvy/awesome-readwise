@@ -252,6 +252,8 @@ Read, manage your library, and revisit highlights.
 
 ### KOReader
 
+- [koreader-readwise-books](https://github.com/maneetpaul/koreader-readwise-books) *(Books)* - A KOReader plugin that uploads your reading sessions, and optionally your highlights, to Readwise. ([website](https://maneetpaul.github.io/koreader-readwise-books/))
+- [readwisebooks.koplugin](https://github.com/Kageetai/readwisebooks.koplugin) *(Books)* - A KOReader plugin that syncs reading time and finished-book dates to Readwise Books, including historical reading stats.
 - [readwisereader](https://github.com/tomtom800/readwisereader) ![Stars](https://img.shields.io/github/stars/tomtom800/readwisereader?style=social) *(Highlights + Reader)* **Archived** - A plugin to sync documents to KOReader.
 
 ### Reader apps & customization
