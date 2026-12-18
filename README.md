@@ -25,7 +25,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### Bluesky
 
-- [bsky-readwise](https://github.com/htried/bsky-readwise) *(Highlights + Reader)* - Syncs Bluesky bookmarks into Readwise and Reader.
+- [bsky-readwise](https://github.com/htried/bsky-readwise) ![Stars](https://img.shields.io/github/stars/htried/bsky-readwise?style=social) *(Highlights + Reader)* - Syncs Bluesky bookmarks into Readwise and Reader.
 
 ### Book summaries
 
@@ -37,13 +37,13 @@ Bring highlights, notes, and documents into Readwise or Reader.
 - [comments-to-readwise](https://github.com/marcus-crane/comments-to-readwise) ![Stars](https://img.shields.io/github/stars/marcus-crane/comments-to-readwise?style=social) *(Highlights)* - A basic extension for sending comments to Readwise as "tweets". ([demo](https://github.com/marcus-crane/comments-to-readwise/blob/main/docs/example.png))
 - [plus-readwise](https://github.com/jchen1/plus-readwise) ![Stars](https://img.shields.io/github/stars/jchen1/plus-readwise?style=social) *(Highlights)* - Save snippets from the browser to Readwise.
 - [PopClip](https://www.popclip.app/extensions/#q=readwise) *(Highlights)* - Instant text actions to save highlights to Readwise.
-- [readwise-reader-importer](https://github.com/Glyphack/readwise-reader-importer) *(Reader)* - A Chrome extension that imports YouTube playlists into Reader.
+- [readwise-reader-importer](https://github.com/Glyphack/readwise-reader-importer) ![Stars](https://img.shields.io/github/stars/Glyphack/readwise-reader-importer?style=social) *(Reader)* - A Chrome extension that imports YouTube playlists into Reader.
 
 ### Calibre
 
 - [calibre-plugin-readwise](https://github.com/iamwillbar/calibre-plugin-readwise) ![Stars](https://img.shields.io/github/stars/iamwillbar/calibre-plugin-readwise?style=social) *(Highlights)* - An export plugin for Calibre. ([demo](https://user-images.githubusercontent.com/3266447/107865551-7d952c80-6e1c-11eb-9ff3-3b8586defd68.GIF))
 - [calibre-readwise-books](https://github.com/Scarvy/calibre-readwise-books) ![Stars](https://img.shields.io/github/stars/Scarvy/calibre-readwise-books?style=social) *(Books)* - Calibre plugin for macOS that records reading sessions in the e-book viewer and syncs them, along with highlights and notes, to Readwise Books.
-- [calibre-readwise](https://github.com/andrewfoster/calibre-readwise) *(Reader)* - A Calibre plugin that converts books to EPUB and uploads them to Reader and Books.
+- [calibre-readwise](https://github.com/andrewfoster/calibre-readwise) ![Stars](https://img.shields.io/github/stars/andrewfoster/calibre-readwise?style=social) *(Reader)* - A Calibre plugin that converts books to EPUB and uploads them to Reader and Books.
 
 ### Diigo
 
@@ -60,7 +60,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### flomo
 
-- [flomo2Readwise](https://github.com/Bachery/flomo2Readwise) *(Highlights)* - Imports flomo memos into Readwise every day with a GitHub Action.
+- [flomo2Readwise](https://github.com/Bachery/flomo2Readwise) ![Stars](https://img.shields.io/github/stars/Bachery/flomo2Readwise?style=social) *(Highlights)* - Imports flomo memos into Readwise every day with a GitHub Action.
 
 ### Google Docs
 
@@ -73,7 +73,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 ### Kindle
 
 - [kindle2readwise](https://github.com/biokraft/kindle2readwise) ![Stars](https://img.shields.io/github/stars/biokraft/kindle2readwise?style=social) *(Highlights)* - A Python app for exporting Kindle highlights to Readwise.
-- [kindle-readwise](https://github.com/dpashutskii/kindle-readwise) *(Books)* - Sends reading sessions from a jailbroken Kindle's own reader to Readwise Books.
+- [kindle-readwise](https://github.com/dpashutskii/kindle-readwise) ![Stars](https://img.shields.io/github/stars/dpashutskii/kindle-readwise?style=social) *(Books)* - Sends reading sessions from a jailbroken Kindle's own reader to Readwise Books.
 
 ### Kobo
 
@@ -90,7 +90,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 - [Readwise.md](https://github.com/bobbyhiddn/Readwise.md) ![Stars](https://img.shields.io/github/stars/bobbyhiddn/Readwise.md?style=social) *(Highlights)* - A script that pushes all quotes from a folder to Readwise.
 - [readwise-note-extractor](https://github.com/elchead/readwise-note-extractor) ![Stars](https://img.shields.io/github/stars/elchead/readwise-note-extractor?style=social) *(Highlights)* - Export markdown highlights to Readwise.
-- [folio](https://github.com/GustavoCaso/folio) *(Highlights)* - A self-hosted EPUB reader that sends its highlights to Readwise.
+- [folio](https://github.com/GustavoCaso/folio) ![Stars](https://img.shields.io/github/stars/GustavoCaso/folio?style=social) *(Highlights)* - A self-hosted EPUB reader that sends its highlights to Readwise.
 
 ### Logseq
 
@@ -113,7 +113,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 ### Obsidian
 
 - [obsidian-readwise-reader](https://github.com/joerncodes/obsidian-readwise-reader) ![Stars](https://img.shields.io/github/stars/joerncodes/obsidian-readwise-reader?style=social) *(Reader)* - An Obsidian plugin to publish notes to Readwise Reader.
-- [readwise-push](https://github.com/OmarHedeya95/readwise-push) *(Highlights)* - An Obsidian plugin that sends selected note text to Readwise as highlights.
+- [readwise-push](https://github.com/OmarHedeya95/readwise-push) ![Stars](https://img.shields.io/github/stars/OmarHedeya95/readwise-push?style=social) *(Highlights)* - An Obsidian plugin that sends selected note text to Readwise as highlights.
 
 ### Podcasts
 
@@ -155,7 +155,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 
 ### WeChat
 
-- [wecom-robot](https://github.com/kevin1sMe/wecom-robot) *(Reader)* - A self-hosted WeCom bot that saves WeChat articles and links sent to it into Reader.
+- [wecom-robot](https://github.com/kevin1sMe/wecom-robot) ![Stars](https://img.shields.io/github/stars/kevin1sMe/wecom-robot?style=social) *(Reader)* - A self-hosted WeCom bot that saves WeChat articles and links sent to it into Reader.
 
 ### Weread
 
@@ -196,7 +196,7 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### Day One
 
-- [readwise-dayone](https://github.com/ysakols/readwise-dayone) *(Reader)* - Syncs archived Reader items to Day One journal entries.
+- [readwise-dayone](https://github.com/ysakols/readwise-dayone) ![Stars](https://img.shields.io/github/stars/ysakols/readwise-dayone?style=social) *(Reader)* - Syncs archived Reader items to Day One journal entries.
 
 ### Discord
 
@@ -224,7 +224,7 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 - [obsidian-readwise-inbox](https://github.com/TfTHacker/obsidian-readwise-inbox) ![Stars](https://img.shields.io/github/stars/TfTHacker/obsidian-readwise-inbox?style=social) *(Highlights)* - An inbox for processing Readwise highlights in Obsidian.
 - [obsidian-readwise](https://github.com/renehernandez/obsidian-readwise) ![Stars](https://img.shields.io/github/stars/renehernandez/obsidian-readwise?style=social) *(Highlights)* - Sync Readwise highlights into your Obsidian vault.
-- [obsidian-readwise](https://github.com/readwiseio/obsidian-readwise) *(Highlights)* - The official plugin for exporting Readwise highlights to Obsidian.
+- [obsidian-readwise](https://github.com/readwiseio/obsidian-readwise) ![Stars](https://img.shields.io/github/stars/readwiseio/obsidian-readwise?style=social) *(Highlights)* - The official plugin for exporting Readwise highlights to Obsidian.
 
 ### Pinboard
 
@@ -233,12 +233,12 @@ Send Readwise highlights or Reader documents to other apps and files.
 
 ### reMarkable
 
-- [readwise-to-remarkable](https://github.com/donmerendolo/readwise-to-remarkable) *(Reader)* - Syncs documents from Reader to a reMarkable tablet.
+- [readwise-to-remarkable](https://github.com/donmerendolo/readwise-to-remarkable) ![Stars](https://img.shields.io/github/stars/donmerendolo/readwise-to-remarkable?style=social) *(Reader)* - Syncs documents from Reader to a reMarkable tablet.
 
 ### RemNote
 
 - [remnote-readwise](https://github.com/bjsi/remnote-readwise) ![Stars](https://img.shields.io/github/stars/bjsi/remnote-readwise?style=social) *(Highlights)* - Sync Readwise highlights into RemNote.
-- [remwise](https://github.com/msf999/remwise) *(Highlights)* - Syncs tagged Readwise highlights into RemNote.
+- [remwise](https://github.com/msf999/remwise) ![Stars](https://img.shields.io/github/stars/msf999/remwise?style=social) *(Highlights)* - Syncs tagged Readwise highlights into RemNote.
 
 ### Roam
 
@@ -282,24 +282,24 @@ Read, manage your library, and revisit highlights.
 - [koreader-readwise-books](https://github.com/maneetpaul/koreader-readwise-books) ![Stars](https://img.shields.io/github/stars/maneetpaul/koreader-readwise-books?style=social) *(Books)* - A KOReader plugin that uploads your reading sessions, and optionally your highlights, to Readwise. ([website](https://maneetpaul.github.io/koreader-readwise-books/))
 - [readwisebooks.koplugin](https://github.com/Kageetai/readwisebooks.koplugin) ![Stars](https://img.shields.io/github/stars/Kageetai/readwisebooks.koplugin?style=social) *(Books)* - A KOReader plugin that syncs reading time and finished-book dates to Readwise Books, including historical reading stats.
 - [readwisereader](https://github.com/tomtom800/readwisereader) ![Stars](https://img.shields.io/github/stars/tomtom800/readwisereader?style=social) *(Highlights + Reader)* **Archived** - A plugin to sync documents to KOReader.
-- [crosspoint-sync](https://github.com/crosspoint-reader/crosspoint-sync) *(Highlights + Reader)* - Syncs highlights and reading progress from KOSync-compatible e-readers to Readwise and Reader.
-- [readwisereader.koplugin](https://github.com/Endle/readwisereader.koplugin) *(Reader)* - A KOReader plugin that downloads Reader articles, archives finished ones, and sends highlights back.
-- [readwise-books.koplugin](https://github.com/wbh1/readwise-books.koplugin) *(Books)* - A KOReader plugin that syncs reading sessions with Readwise Books.
+- [crosspoint-sync](https://github.com/crosspoint-reader/crosspoint-sync) ![Stars](https://img.shields.io/github/stars/crosspoint-reader/crosspoint-sync?style=social) *(Highlights + Reader)* - Syncs highlights and reading progress from KOSync-compatible e-readers to Readwise and Reader.
+- [readwisereader.koplugin](https://github.com/Endle/readwisereader.koplugin) ![Stars](https://img.shields.io/github/stars/Endle/readwisereader.koplugin?style=social) *(Reader)* - A KOReader plugin that downloads Reader articles, archives finished ones, and sends highlights back.
+- [readwise-books.koplugin](https://github.com/wbh1/readwise-books.koplugin) ![Stars](https://img.shields.io/github/stars/wbh1/readwise-books.koplugin?style=social) *(Books)* - A KOReader plugin that syncs reading sessions with Readwise Books.
 
 ### Reader apps & customization
 
 - [enhanced-readwise-reader](https://github.com/sodastereo/enhanced-readwise-reader) ![Stars](https://img.shields.io/github/stars/sodastereo/enhanced-readwise-reader?style=social) *(Reader)* - An enhanced version of the Readwise Reader UI for the Arc browser Boost. ([demo](https://user-images.githubusercontent.com/65195487/209231931-0c985583-0a87-42e0-925a-b9fde5e4c2e0.png))
 - [readwise-lite](https://github.com/rockiedo/readwise-lite) ![Stars](https://img.shields.io/github/stars/rockiedo/readwise-lite?style=social) *(Highlights)* - A cross-platform Readwise Highlights client built with Flutter.
 - [readwise-reader-desktop](https://github.com/ondrejfuhrer/readwise-reader-desktop) ![Stars](https://img.shields.io/github/stars/ondrejfuhrer/readwise-reader-desktop?style=social) *(Reader)* - A simple Electron app for the Readwise Reader web application.
-- [foliole](https://github.com/campfirium/foliole) *(Highlights + Reader)* - An incremental reading app that brings in material from Reader and Readwise.
-- [readloop](https://github.com/readloopsync/readloop) *(Reader)* - Puts a Reader library on CrossPoint and Xteink e-readers through OPDS and EPUB, and syncs read state back.
-- [readwise-full-content](https://github.com/BYK/readwise-full-content) *(Reader)* - A Firefox extension that replaces paywalled stubs in Reader with the full article from your own browser session.
+- [foliole](https://github.com/campfirium/foliole) ![Stars](https://img.shields.io/github/stars/campfirium/foliole?style=social) *(Highlights + Reader)* - An incremental reading app that brings in material from Reader and Readwise.
+- [readloop](https://github.com/readloopsync/readloop) ![Stars](https://img.shields.io/github/stars/readloopsync/readloop?style=social) *(Reader)* - Puts a Reader library on CrossPoint and Xteink e-readers through OPDS and EPUB, and syncs read state back.
+- [readwise-full-content](https://github.com/BYK/readwise-full-content) ![Stars](https://img.shields.io/github/stars/BYK/readwise-full-content?style=social) *(Reader)* - A Firefox extension that replaces paywalled stubs in Reader with the full article from your own browser session.
 
 ### Reader library management
 
 - [readwise-reader-management](https://github.com/LZong-tw/readwise-reader-management) ![Stars](https://img.shields.io/github/stars/LZong-tw/readwise-reader-management?style=social) *(Reader)* - A CLI-based tool to manage documents in Readwise, currently focused on bulk duplicate deletions.
 - [readwise-reader-filter](https://github.com/volker-fr/readwise-reader-filter) ![Stars](https://img.shields.io/github/stars/volker-fr/readwise-reader-filter?style=social) *(Reader)* - A CLI tool to filter and manage Readwise Reader feed entries by configurable rules.
-- [Readwise-kindle-to-reader](https://github.com/derekvan/Readwise-kindle-to-reader) *(Highlights + Reader)* - Moves a book's older Readwise highlights onto its EPUB in Reader as real highlights.
+- [Readwise-kindle-to-reader](https://github.com/derekvan/Readwise-kindle-to-reader) ![Stars](https://img.shields.io/github/stars/derekvan/Readwise-kindle-to-reader?style=social) *(Highlights + Reader)* - Moves a book's older Readwise highlights onto its EPUB in Reader as real highlights.
 
 ### Reading habits
 
@@ -311,8 +311,8 @@ Read, manage your library, and revisit highlights.
 - [readwise-feed](https://github.com/jckw/readwise-feed) ![Stars](https://img.shields.io/github/stars/jckw/readwise-feed?style=social) *(Highlights)* - A passive social media feed of user's reading activity.
 - [readwise-random-quote](https://github.com/TedisAgolli/readwise-random-quote) ![Stars](https://img.shields.io/github/stars/TedisAgolli/readwise-random-quote?style=social) *(Highlights)* - A Next.js app that generates quotes from Readwise highlights.
 - [Taco Digest](https://tacodigest.com/readwise-to-email) *(Highlights)* - A personal email digest that shows your Readwise Daily Review alongside your newsletters, RSS feeds and other sources.
-- [readwise-android-widget](https://github.com/benstockhecke/readwise-android-widget) *(Highlights)* - A customizable Android home screen widget for Readwise highlights.
-- [trmnl-plugins](https://github.com/jay-allan/trmnl-plugins) *(Highlights)* - TRMNL plugins, including one that shows your Readwise Daily Review on a TRMNL e-ink display.
+- [readwise-android-widget](https://github.com/benstockhecke/readwise-android-widget) ![Stars](https://img.shields.io/github/stars/benstockhecke/readwise-android-widget?style=social) *(Highlights)* - A customizable Android home screen widget for Readwise highlights.
+- [trmnl-plugins](https://github.com/jay-allan/trmnl-plugins) ![Stars](https://img.shields.io/github/stars/jay-allan/trmnl-plugins?style=social) *(Highlights)* - TRMNL plugins, including one that shows your Readwise Daily Review on a TRMNL e-ink display.
 
 ## Automation & sharing
 
@@ -379,8 +379,8 @@ Chat with highlights, use AI assistants, and connect agents through skills and M
 - [readwise-mcp-enhanced](https://github.com/arnaldo-delisio/readwise-mcp-enhanced) ![Stars](https://img.shields.io/github/stars/arnaldo-delisio/readwise-mcp-enhanced?style=social) *(Highlights + Reader)* - An MCP server for Highlights and Reader with text processing and context optimization.
 - [Readwise MCP](https://readwise.io/mcp) *(Highlights + Reader)* - The official hosted MCP server.
 - [readwise-mcp-http-server](https://github.com/CaseyRo/readwise-mcp-http-server) ![Stars](https://img.shields.io/github/stars/CaseyRo/readwise-mcp-http-server?style=social) *(Highlights)* - A Node.js HTTP server that provides proper MCP over HTTP.
-- [readwise-mcp](https://github.com/IAmAlexander/readwise-mcp) *(Highlights)* - An MCP server for Readwise highlights.
-- [reader-mcp-server](https://github.com/xinthink/reader-mcp-server) *(Reader)* - An MCP server that connects a Reader library to LLMs.
+- [readwise-mcp](https://github.com/IAmAlexander/readwise-mcp) ![Stars](https://img.shields.io/github/stars/IAmAlexander/readwise-mcp?style=social) *(Highlights)* - An MCP server for Readwise highlights.
+- [reader-mcp-server](https://github.com/xinthink/reader-mcp-server) ![Stars](https://img.shields.io/github/stars/xinthink/reader-mcp-server?style=social) *(Reader)* - An MCP server that connects a Reader library to LLMs.
 
 ## Developer tools
 
@@ -417,7 +417,7 @@ Build your own integrations with API documentation, client libraries, and comman
 ### Go libraries
 
 - [readwise-go](https://github.com/ethanholz/readwise-go) ![Stars](https://img.shields.io/github/stars/ethanholz/readwise-go?style=social) *(Highlights)* - A wrapper around Readwise API.
-- [go-readwise-reader](https://github.com/tcnksm/go-readwise-reader) *(Reader)* - A Go client library for the Reader API.
+- [go-readwise-reader](https://github.com/tcnksm/go-readwise-reader) ![Stars](https://img.shields.io/github/stars/tcnksm/go-readwise-reader?style=social) *(Reader)* - A Go client library for the Reader API.
 
 ### Ruby libraries
 
