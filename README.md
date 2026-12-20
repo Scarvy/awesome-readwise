@@ -29,6 +29,7 @@ Bring highlights, notes, and documents into Readwise or Reader.
 - [audiobookshelf-readwise-sync](https://github.com/cliophate/audiobookshelf-readwise-sync) ![Stars](https://img.shields.io/github/stars/cliophate/audiobookshelf-readwise-sync?style=social) *(Books)* - Syncs Audiobookshelf listening sessions and progress to Readwise Books with Docker.
 - [clip](https://github.com/mhdempsey/clip) ![Stars](https://img.shields.io/github/stars/mhdempsey/clip?style=social) *(Highlights)* - Mac and iPhone apps that turn moments in DRM-free audiobooks into text highlights in Readwise.
 - [earlights](https://github.com/jeffrto/earlights) ![Stars](https://img.shields.io/github/stars/jeffrto/earlights?style=social) *(Highlights)* - A Linux command-line tool that turns Audible bookmarks into text highlights and sends them to Readwise.
+- [Gleeman](https://gleemanapp.com) *(Highlights + Books)* - An iPhone audiobook player for DRM-free files that sends highlights to Readwise and listening sessions to Readwise Books, with a one-time purchase.
 
 ### Bluesky
 
