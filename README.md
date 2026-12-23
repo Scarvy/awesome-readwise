@@ -516,6 +516,7 @@ Standalone apps that can connect to your Readwise account.
 - [Taco Digest](https://tacodigest.com/readwise-to-email) *(Highlights)* - A personal email digest that shows your Readwise Daily Review alongside your newsletters, RSS feeds and other sources.
 - [thock](https://github.com/DiegoTavares/thock) ![Stars](https://img.shields.io/github/stars/DiegoTavares/thock?style=social) *(Highlights)* - A Markdown second-brain editor that syncs Readwise highlights into notes.
 - [VoxCarrel](https://github.com/gemglobalventures/voxcarrel) ![Stars](https://img.shields.io/github/stars/gemglobalventures/voxcarrel?style=social) *(Highlights)* - A Mac library manager for audiobooks, ebooks, and comics that imports Readwise highlights and attaches them to the matching books.
+- [Book Conqueror](https://bookconqueror.com) *(Highlights)* - PDF reader for Mac that exports highlights and notes as a CSV file for Readwise.
 
 ## Developer tools
 
